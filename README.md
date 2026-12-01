@@ -1,20 +1,13 @@
 # CCNA Practice Lab
 
-Independent practice for Cisco CCNA 200-301 v1.1. Includes 135 original single-answer questions and 69 generated IPv4 subnetting exercises (204 total), across six exam domains. Not actual Cisco exam questions or an official passing-score simulator.
+Independent Cisco CCNA 200-301 v1.1 study site, styled after the Terraform 004 Practice Lab. 479 original practice items including generated subnetting and routing variations. No leaked exam questions.
 
-## Features
-- Study mode with explanations
-- Timed mock exams with approximate syllabus weighting (subject to available questions)
-- Topic filtering, shuffled choices, results by domain, missed-question review and local best score
+Features: 10-question quick practice, 25-question deep dive, 100-question/120-minute weighted mock exam, six domains, searchable question bank, multiple-answer and true/false items, flags, bookmarks, explanations, local progress and resumable sessions, light/dark themes.
 
-## Run
-Open `index.html` alongside `questions.js` in a browser. No server, npm or dependencies required.
+Open index.html or publish main / root using GitHub Pages. No build or backend required.
 
-## GitHub Pages
-In Settings → Pages select Deploy from a branch, `main`, `/ (root)`, then Save. The expected URL is https://rgardiner2002.github.io/cisco-ccna-quiz/ once published.
+https://rgardiner2002.github.io/cisco-ccna-quiz/
 
 Official objectives: https://learningnetwork.cisco.com/s/ccna-exam-topics
 
-Question bank: `questions.js`; generated subnetting exercises and UI: `index.html`.
-
-Practice with Packet Tracer or IOS labs as well; this site does not simulate device configuration labs.
+Practice scores are not official passing predictions. Supplement with hands-on IOS and Packet Tracer labs.
