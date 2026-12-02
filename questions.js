@@ -16721,5 +16721,347 @@ window.CCNA_QUESTIONS = [
     "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
     "difficulty": "medium",
     "type": "single"
+  },
+  {
+    "id": "ccna-980",
+    "topic": "access",
+    "question": "Which TWO are common causes of an access port showing no physical link?",
+    "options": [
+      "Disconnected cable",
+      "Remote NIC powered off",
+      "Incorrect DNS suffix alone",
+      "Incorrect DHCP lease duration alone"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Physical link depends on cabling and an operational link partner.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-981",
+    "topic": "access",
+    "question": "What does an STP port cost represent?",
+    "options": [
+      "Number of VLANs allowed",
+      "Administrative distance",
+      "TCP window size",
+      "Relative cost of traversing a link toward the root"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "STP uses accumulated path cost when selecting the best root path.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-982",
+    "topic": "access",
+    "question": "In a simple STP topology, a switch has two root paths with costs 19 and 38. Which path is preferred when other conditions are normal?",
+    "options": [
+      "Both as root ports",
+      "The path with highest IP address",
+      "Cost 19",
+      "Cost 38"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The lower accumulated root path cost is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-983",
+    "topic": "access",
+    "question": "Which TWO are useful checks when a tagged WLAN's clients cannot reach their gateway but association succeeds?",
+    "options": [
+      "NTP stratum of an unrelated router",
+      "WLAN-to-VLAN mapping",
+      "VLAN availability along the wired forwarding path",
+      "Client screen brightness"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Wireless association alone does not prove wired VLAN connectivity.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-984",
+    "topic": "access",
+    "question": "Which Cisco IOS command shows the configured native VLAN on an operational trunk?",
+    "options": [
+      "show interfaces trunk",
+      "show ip ospf database",
+      "show access-lists",
+      "show ip dhcp pool"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Trunk output includes the native VLAN.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-985",
+    "topic": "connectivity",
+    "question": "An IPv4 static route specifies a next-hop address that cannot be resolved through any usable route. Is the static route normally installed?",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A recursive next hop must be reachable for the ordinary static route to be installed.",
+    "difficulty": "medium",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-986",
+    "topic": "connectivity",
+    "question": "Which TWO conditions are required for normal inter-subnet communication between two end hosts?",
+    "options": [
+      "Identical IPv4 addresses on both hosts",
+      "Identical switch interface names",
+      "Usable forwarding paths for both directions",
+      "Correct local gateway selection when needed"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Bidirectional communication requires usable paths and correct host forwarding decisions.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-987",
+    "topic": "connectivity",
+    "question": "A router uses a 100 Mbps OSPF reference bandwidth. Why can both 1 Gbps and 10 Gbps interfaces have cost 1 by default?",
+    "options": [
+      "The router uses hop count only",
+      "The computed cost has a minimum of 1",
+      "OSPF ignores bandwidth in every case",
+      "Both interfaces operate at 100 Mbps"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A higher reference bandwidth can differentiate modern high-speed links.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-988",
+    "topic": "connectivity",
+    "question": "Which TWO configuration values can influence HSRP active-router selection?",
+    "options": [
+      "HSRP priority",
+      "Interface tracking that reduces effective priority",
+      "DNS TTL",
+      "STP port cost directly"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Configured priority and tracking can influence the active role, subject to election and preemption behavior.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-989",
+    "topic": "services",
+    "question": "Which DHCPv4 option supplies the default router addresses?",
+    "options": [
+      "Option 6",
+      "Option 51",
+      "Option 53",
+      "Option 3"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Option 3 specifies routers.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-990",
+    "topic": "services",
+    "question": "Which DHCPv4 option supplies DNS server addresses?",
+    "options": [
+      "Option 51",
+      "Option 53",
+      "Option 6",
+      "Option 3"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Option 6 supplies DNS servers.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-991",
+    "topic": "services",
+    "question": "Which DHCPv4 option identifies message type such as Discover or Offer?",
+    "options": [
+      "Option 51",
+      "Option 53",
+      "Option 3",
+      "Option 6"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Option 53 identifies the DHCP message type.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-992",
+    "topic": "services",
+    "question": "Which TWO can help diagnose a client receiving the wrong DHCP options?",
+    "options": [
+      "Inspect the selected DHCP server's scope configuration",
+      "Capture or inspect the DHCP Offer and ACK",
+      "Change all switch MAC addresses",
+      "Disable routing throughout the campus"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Scope configuration and actual messages show which options the client receives.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-993",
+    "topic": "security",
+    "question": "A network device's administrative account is compromised. Which TWO immediate containment measures are appropriate?",
+    "options": [
+      "Review and restrict active administrative access",
+      "Disable all audit logging",
+      "Publish the compromised password",
+      "Revoke or rotate the affected credentials"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Credential revocation and access containment limit further misuse.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-994",
+    "topic": "security",
+    "question": "Which security property is most directly supported by checking a downloaded configuration file against a trusted cryptographic hash?",
+    "options": [
+      "Network routing",
+      "VLAN isolation",
+      "Integrity",
+      "Availability"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A trusted hash can detect unauthorized or accidental file changes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-995",
+    "topic": "security",
+    "question": "Which TWO protections can reduce the risk of a rogue access-layer device?",
+    "options": [
+      "Increasing OSPF reference bandwidth",
+      "802.1X access control",
+      "Disabling unused switch ports",
+      "Increasing DNS TTL"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Both controls restrict unauthorized attachment.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-996",
+    "topic": "automation",
+    "question": "Which TWO items are useful when documenting an API request that failed?",
+    "options": [
+      "HTTP response status",
+      "Relevant sanitized response body",
+      "Plaintext access token in a public log",
+      "An unrelated switch MAC address"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Status and sanitized response details help isolate failures without exposing credentials.",
+    "difficulty": "medium",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-997",
+    "topic": "automation",
+    "question": "What is the advantage of using an API schema when constructing automation?",
+    "options": [
+      "Guarantees zero packet loss",
+      "Replaces authorization",
+      "Automatically supplies credentials",
+      "Defines expected fields and data types"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A schema describes valid data structures and helps validation.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-998",
+    "topic": "automation",
+    "question": "A REST API returns {\"enabled\": \"false\"}. Is enabled a JSON boolean?",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The quoted value is a string, not the boolean false.",
+    "difficulty": "medium",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-999",
+    "topic": "automation",
+    "question": "A controller's API accepts a request and returns HTTP 202. Does that status alone prove the configuration change has finished?",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "202 Accepted means processing has been accepted but may not be complete.",
+    "difficulty": "medium",
+    "type": "tf"
   }
 ];
