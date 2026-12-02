@@ -12737,5 +12737,3989 @@ window.CCNA_QUESTIONS = [
     "explanation": "Data handling and organizational policy matter.",
     "difficulty": "medium",
     "type": "single"
+  },
+  {
+    "id": "ccna-746",
+    "topic": "access",
+    "question": "SW1 connects to SW2 via a trunk. VLAN 40 is present and allowed on SW1 but absent from SW2's VLAN database. Which action restores Layer 2 forwarding for VLAN 40?",
+    "options": [
+      "Configure a default route on SW2",
+      "Configure VLAN 40 as native on SW1",
+      "Create VLAN 40 on SW2",
+      "Change SW1 to access mode"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Both switches need an active VLAN and a forwarding trunk carrying it.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-747",
+    "topic": "access",
+    "question": "A phone and PC share an access port. The phone supports voice VLAN tagging. Which TWO commands establish data VLAN 10 and voice VLAN 20?",
+    "options": [
+      "ip route 10.0.0.0 255.0.0.0",
+      "switchport access vlan 10",
+      "switchport voice vlan 20",
+      "switchport trunk native vlan 20"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "The access VLAN carries ordinary untagged PC traffic; the voice VLAN identifies tagged phone traffic.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-748",
+    "topic": "access",
+    "question": "Two redundant trunks connect switches. What TWO observations support a healthy per-VLAN spanning-tree topology?",
+    "options": [
+      "A single elected root per instance",
+      "An alternate port discarding redundant traffic",
+      "Every redundant path forwards simultaneously without a bundle",
+      "Every non-root bridge has two root ports in the same instance"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "STP elects one root per instance and can block redundant paths.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-749",
+    "topic": "access",
+    "question": "A switchport configured as an edge port connects to another switch accidentally. Which TWO actions are appropriate?",
+    "options": [
+      "Remove edge configuration if it is an intended switch uplink",
+      "Disable spanning tree on all switches",
+      "Ignore received BPDUs",
+      "Investigate the unexpected switch connection"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Switch uplinks should participate in normal STP, and unintended bridges should be investigated.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-750",
+    "topic": "access",
+    "question": "Which TWO conditions can prevent LACP members from bundling correctly?",
+    "options": [
+      "Different interface descriptions",
+      "Different remote interface numbers",
+      "Incompatible switchport settings",
+      "Different configured member speeds on platforms requiring equal speeds"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Bundle members require compatible Layer 2 and physical settings.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-751",
+    "topic": "access",
+    "question": "A client can associate to a WLAN but fails 802.1X authentication. Which TWO should be checked first?",
+    "options": [
+      "Ethernet MAC aging on an unrelated VLAN",
+      "RADIUS reachability from the authenticator",
+      "Client EAP configuration and credentials",
+      "OSPF router ID of an unrelated WAN router"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Enterprise authentication depends on the authentication path and compatible EAP credentials.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-752",
+    "topic": "access",
+    "question": "Which TWO factors affect wireless channel reuse planning?",
+    "options": [
+      "Channel width",
+      "Co-channel interference",
+      "IPv4 administrative distance",
+      "DHCP lease length"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Width and overlapping coverage affect spectrum reuse.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-753",
+    "topic": "access",
+    "question": "A trunk carries VLANs 10 and 20, and its native VLAN is 99 on both ends. Which statement is correct under default native VLAN tagging behavior?",
+    "options": [
+      "All frames are untagged",
+      "VLAN 10 is always native",
+      "Native VLAN 99 automatically permits all VLANs",
+      "VLAN 10 and 20 user frames are tagged"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Non-native VLANs are identified by 802.1Q tags.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-754",
+    "topic": "access",
+    "question": "An access port is configured for VLAN 20. Its connected ordinary PC sends an untagged frame. Which VLAN is assigned?",
+    "options": [
+      "The trunk native VLAN on another interface",
+      "4095",
+      "20",
+      "1 regardless of configuration"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The ingress access port assigns untagged traffic to its access VLAN.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-755",
+    "topic": "access",
+    "question": "A switch learns two hosts in different VLANs. Can their traffic be forwarded between VLANs using only ordinary Layer 2 bridging?",
+    "options": [
+      "Yes, if CDP is enabled",
+      "No, Layer 3 forwarding is needed",
+      "Yes, if both MACs are known",
+      "Yes, if both are full duplex"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "VLANs are distinct Layer 2 domains; communication requires routing or an equivalent Layer 3 function.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-756",
+    "topic": "access",
+    "question": "Which TWO are typical ways to implement inter-VLAN routing?",
+    "options": [
+      "Router subinterfaces over a trunk",
+      "Layer 3 switch SVIs with routing enabled",
+      "A passive patch panel",
+      "PortFast alone"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Both subinterfaces and SVIs provide Layer 3 interfaces for VLANs.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-757",
+    "topic": "access",
+    "question": "Which command changes a supported multilayer switch interface from switchport to routed port?",
+    "options": [
+      "no ip routing",
+      "switchport mode access",
+      "spanning-tree portfast",
+      "no switchport"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A routed port can then receive its own IP address.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-758",
+    "topic": "access",
+    "question": "A port-channel configured as a trunk has two physical members. Where should shared logical trunk settings ordinarily be applied?",
+    "options": [
+      "Loopback interface",
+      "Console line",
+      "Port-channel interface",
+      "Only one arbitrary member"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Common logical configuration belongs on the port-channel interface, with compatible members.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-759",
+    "topic": "access",
+    "question": "A switch has no MAC entry for a unicast destination. Does the unknown unicast flood cross into an unrelated VLAN?",
+    "options": [
+      "No",
+      "Yes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Layer 2 flooding is scoped to the VLAN.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-760",
+    "topic": "access",
+    "question": "An AP's management VLAN and a client's WLAN VLAN must always be identical.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Management and client traffic can use distinct VLANs.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-761",
+    "topic": "services",
+    "question": "A DHCP client broadcasts Discover on VLAN 30, but its server resides in VLAN 100. What feature on the VLAN 30 gateway enables communication?",
+    "options": [
+      "Static NAT for each client",
+      "PortFast",
+      "OSPF passive interface only",
+      "DHCP relay"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Relay forwards client broadcasts to a configured server.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-762",
+    "topic": "services",
+    "question": "Clients receive IP addresses but no default gateway from a Cisco DHCP pool. Which setting should be investigated?",
+    "options": [
+      "lease only",
+      "network mask only",
+      "default-router",
+      "dns-server"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The default-router pool setting supplies the gateway option.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-763",
+    "topic": "services",
+    "question": "A host can resolve a DNS A record but cannot establish TCP 443 to that returned IPv4 address. What does the successful DNS lookup demonstrate?",
+    "options": [
+      "TLS authentication succeeded",
+      "Name resolution succeeded, but application connectivity remains unproven",
+      "TCP 443 must be open",
+      "Every route is valid in both directions"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "DNS resolution does not prove transport or application reachability.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-764",
+    "topic": "services",
+    "question": "A DNS query response is truncated. Which transport can classic DNS use to obtain the complete response?",
+    "options": [
+      "TCP port 53",
+      "TCP port 22",
+      "UDP port 67",
+      "UDP port 123"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "DNS supports TCP, including fallback for truncated UDP responses.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-765",
+    "topic": "services",
+    "question": "Which TWO information fields are commonly needed to troubleshoot NAT on an IOS router?",
+    "options": [
+      "Translation table and matching rule",
+      "STP bridge priority of every LAN switch",
+      "Wireless SSID broadcast status",
+      "Inside/outside interface assignments"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "NAT depends on direction, matching and actual translations.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-766",
+    "topic": "services",
+    "question": "An inside source NAT ACL matches 10.0.0.0/24, but the client is 10.0.1.25. What is the likely result for that rule?",
+    "options": [
+      "The client's address becomes the native VLAN",
+      "The router changes its DHCP lease",
+      "The client does not match for translation",
+      "The ACL automatically expands to a /16"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The source is outside the selected /24.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-767",
+    "topic": "services",
+    "question": "A router uses ip nat inside source list 1 interface Gi0/0 overload. What does interface Gi0/0 identify?",
+    "options": [
+      "The DNS server interface on the client",
+      "The interface address used for translation",
+      "The only possible inside source MAC",
+      "The OSPF area number"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Interface overload uses the specified interface's address as the translated address.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-768",
+    "topic": "services",
+    "question": "Which TWO are common QoS metrics for real-time voice?",
+    "options": [
+      "Delay",
+      "Jitter",
+      "STP bridge ID",
+      "DHCP pool name"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Delay and variation in delay are important to voice quality.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-769",
+    "topic": "services",
+    "question": "A QoS policer permits 10 Mbps but traffic exceeds that rate. Which TWO are possible configured actions for excess traffic?",
+    "options": [
+      "Remark packets",
+      "Increase the physical circuit speed",
+      "Assign a new IPv6 prefix",
+      "Drop packets"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Policers can drop or remark out-of-profile packets.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-770",
+    "topic": "services",
+    "question": "A shaping queue continuously receives more traffic than its configured rate. What can happen if its finite buffer fills?",
+    "options": [
+      "The router automatically buys more bandwidth",
+      "All packets become higher priority",
+      "Packets may be dropped",
+      "The queue becomes infinite"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Shaping buffers bursts, but finite buffers can overflow.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-771",
+    "topic": "services",
+    "question": "Which TWO benefits does authenticated, encrypted SNMPv3 provide compared with SNMPv2c?",
+    "options": [
+      "Unlimited bandwidth",
+      "Message authentication",
+      "Message privacy",
+      "Automatic IP routing"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "SNMPv3 authPriv supports authentication and encryption.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-772",
+    "topic": "services",
+    "question": "Which TWO should be configured for reliable centralized log timestamps?",
+    "options": [
+      "A synchronized time source",
+      "Consistent timestamp settings",
+      "A common VLAN ID on all routers",
+      "The same MAC address on all devices"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Consistent clocks and timestamp formats support event correlation.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-773",
+    "topic": "services",
+    "question": "An NTP client is synchronized to a stratum 2 server. In the normal hierarchy, what stratum will the client report?",
+    "options": [
+      "1",
+      "0",
+      "16",
+      "3"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A synchronized downstream client is one stratum below its selected upstream server.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-774",
+    "topic": "services",
+    "question": "SSH encrypts the session between an administrator and the network device.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SSH provides an encrypted transport for remote administration.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-775",
+    "topic": "services",
+    "question": "Dynamic NAT without overload can always translate more simultaneous distinct inside addresses than the size of its address pool.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ordinary dynamic one-to-one NAT has a finite pool of available global addresses.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-776",
+    "topic": "security",
+    "question": "An ACL contains deny tcp any host 192.0.2.10 eq 22 followed by permit ip any any. What happens to TCP packets destined for 192.0.2.10 port 22?",
+    "options": [
+      "Denied",
+      "Permitted by the later entry",
+      "Translated by NAT automatically",
+      "Matched only if source port is 22"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "First match wins; the specific deny applies before the general permit.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-777",
+    "topic": "security",
+    "question": "An ACL contains permit ip any any followed by deny tcp any any eq 23. Why is the deny ineffective for ordinary IPv4 TCP traffic?",
+    "options": [
+      "TCP port 23 is reserved for OSPF",
+      "Deny entries are never supported",
+      "ACL sequence is evaluated from bottom up",
+      "The earlier permit matches first"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The broad permit shadows the later deny.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-778",
+    "topic": "security",
+    "question": "Which TWO ACEs can be used to allow ordinary DNS traffic to a specified resolver, assuming both DNS transports are required?",
+    "options": [
+      "Permit only TCP destination port 22",
+      "Permit only UDP destination port 67",
+      "Permit UDP destination port 53",
+      "Permit TCP destination port 53"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "DNS commonly uses UDP and can also use TCP.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-779",
+    "topic": "security",
+    "question": "Which TWO practices reduce exposure of management interfaces?",
+    "options": [
+      "Reuse public default passwords",
+      "Restrict management source networks",
+      "Use authenticated encrypted management protocols",
+      "Permit all internet traffic to VTY"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Restricting access and using encrypted authentication reduces exposure.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-780",
+    "topic": "security",
+    "question": "A port-security interface permits one MAC and has learned a PC. A different source MAC arrives in shutdown violation mode. What is expected?",
+    "options": [
+      "Port becomes err-disabled",
+      "New MAC always replaces old MAC",
+      "VLAN becomes a routed network",
+      "The router changes its OSPF cost"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Shutdown mode disables the port upon a violation.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-781",
+    "topic": "security",
+    "question": "Which TWO should be verified before enabling DAI on a VLAN with static-IP devices?",
+    "options": [
+      "Correct trust configuration on infrastructure links",
+      "OSPF DR priority on every access port",
+      "Identical hostnames on all clients",
+      "A valid source of IP-to-MAC bindings for static devices"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "DAI requires valid bindings or configured exceptions and proper trust boundaries.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-782",
+    "topic": "security",
+    "question": "A legitimate DHCP server's replies arrive on an untrusted snooping port. What is the likely result?",
+    "options": [
+      "The port becomes an OSPF neighbor",
+      "The server receives a new VLAN ID",
+      "Server replies are dropped",
+      "All replies are permitted by default"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Snooping blocks server-originated messages on untrusted ports.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-783",
+    "topic": "security",
+    "question": "Which TWO are distinct functions of IPsec?",
+    "options": [
+      "Resolve hostnames through DNS",
+      "Authenticate protected traffic where configured",
+      "Encrypt protected traffic where configured",
+      "Assign VLAN IDs to access ports"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "IPsec supports confidentiality and integrity/authentication depending on the chosen protection.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-784",
+    "topic": "security",
+    "question": "Which TWO actions help reduce the impact of stolen administrative credentials?",
+    "options": [
+      "Enforce MFA",
+      "Restrict administrative privileges",
+      "Disable account audit logs",
+      "Share credentials across all devices"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "MFA and least privilege constrain credential misuse.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-785",
+    "topic": "security",
+    "question": "Which TWO are examples of physical security controls?",
+    "options": [
+      "Controlled access to server rooms",
+      "OSPF authentication",
+      "TLS certificate validation",
+      "Locked network cabinet"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Physical controls limit physical access to equipment.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-786",
+    "topic": "security",
+    "question": "Which TWO are good password management practices?",
+    "options": [
+      "Reuse one password across administrators",
+      "Store plaintext passwords in public repositories",
+      "Use unique strong passwords",
+      "Store secrets in an approved password manager"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Unique passwords and secure storage reduce credential exposure.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-787",
+    "topic": "security",
+    "question": "A WPA2-Enterprise network and a WPA2-Personal network can use different authentication mechanisms while both use AES-CCMP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Enterprise and personal authentication differ while both can use CCMP.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-788",
+    "topic": "security",
+    "question": "A stateful firewall and a traditional stateless ACL inherently maintain identical connection state.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Traditional ACLs do not maintain a full session state table.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-789",
+    "topic": "automation",
+    "question": "An API GET request returns HTTP 401. Which TWO should be investigated?",
+    "options": [
+      "Whether the access token is valid or expired",
+      "The Ethernet native VLAN on an unrelated switch",
+      "Whether an unrelated DNS MX record exists",
+      "Whether credentials are present"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "401 commonly indicates missing or invalid authentication.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-790",
+    "topic": "automation",
+    "question": "An authenticated API client receives HTTP 403 when editing a resource. What should be checked first?",
+    "options": [
+      "Whether IPv6 uses broadcast",
+      "Whether DHCP uses TCP",
+      "Whether the identity has permission for that action",
+      "Whether GET always creates resources"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "403 commonly means the server refuses the operation despite understanding it.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-791",
+    "topic": "automation",
+    "question": "A network API returns HTTP 201 after a successful POST. What does this indicate?",
+    "options": [
+      "The server is temporarily unavailable",
+      "A resource was created",
+      "Authentication failed",
+      "The resource was deleted"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "201 is the Created response status.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-792",
+    "topic": "automation",
+    "question": "A JSON response contains {\"interfaces\":[{\"name\":\"Gi0/1\",\"enabled\":true}]}. What is the type of interfaces?",
+    "options": [
+      "Array",
+      "Boolean",
+      "String",
+      "Number"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The value enclosed in square brackets is an array.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-793",
+    "topic": "automation",
+    "question": "A JSON response contains {\"interfaces\":[{\"name\":\"Gi0/1\",\"enabled\":true}]}. What is the first array element?",
+    "options": [
+      "A string",
+      "A boolean",
+      "An integer",
+      "An object"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The first element is enclosed by curly braces and contains named properties.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-794",
+    "topic": "automation",
+    "question": "Which TWO are valid JSON objects?",
+    "options": [
+      "{vlan:10}",
+      "{'enabled':false}",
+      "{\"vlan\":10}",
+      "{\"enabled\":false}"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "JSON object keys require double quotes, and numbers and booleans are valid values.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-795",
+    "topic": "automation",
+    "question": "Which TWO values are distinct valid JSON types?",
+    "options": [
+      "NaN",
+      "null",
+      "false",
+      "undefined"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "JSON supports null and boolean literals.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-796",
+    "topic": "automation",
+    "question": "An engineer wants repeatable device configuration changes and reviewable history. Which TWO practices help?",
+    "options": [
+      "Maintain templates in version control",
+      "Test automation against a lab or staging environment",
+      "Hardcode all passwords in templates",
+      "Apply unreviewed changes directly to production"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Version control and testing improve consistency and traceability.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-797",
+    "topic": "automation",
+    "question": "A controller changes network policy while switches continue forwarding user packets locally. Which statement best explains this?",
+    "options": [
+      "All data must traverse the controller",
+      "The network cannot use IP",
+      "The switch has no data plane",
+      "Control and forwarding functions can be separated"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Centralized control can coexist with distributed forwarding.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-798",
+    "topic": "automation",
+    "question": "Which TWO are typical benefits of a network overlay?",
+    "options": [
+      "Eliminating the need for an underlay",
+      "Guaranteeing zero latency",
+      "Logical segmentation independent of physical links",
+      "Consistent logical connectivity over a routed transport"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Overlays provide logical connectivity on top of a functioning transport.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-799",
+    "topic": "automation",
+    "question": "Which TWO tasks should occur before deploying AI-generated network changes?",
+    "options": [
+      "Disable all monitoring",
+      "Validate syntax and expected behavior",
+      "Review security and operational impact",
+      "Assume the output is authoritative"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Generated content requires technical review and testing.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-800",
+    "topic": "automation",
+    "question": "Terraform and Ansible always require an agent installed on every managed network device.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Both can interact with supported targets through remote interfaces without a dedicated target agent.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-801",
+    "topic": "automation",
+    "question": "An API response may include a JSON array containing both strings and numbers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "JSON arrays may contain mixed types.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-802",
+    "topic": "connectivity",
+    "question": "Two routers have OSPF area 0 on the same Ethernet link, but one interface is passive. What is expected?",
+    "options": [
+      "Both routers automatically disable OSPF globally",
+      "The passive router becomes DR",
+      "No adjacency forms across that link",
+      "A full adjacency forms without hellos"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Passive interfaces do not send OSPF hellos.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-803",
+    "topic": "connectivity",
+    "question": "An OSPF adjacency fails after one side changes its area from 0 to 1. Which correction is appropriate?",
+    "options": [
+      "Enable port security",
+      "Configure matching area IDs for the link",
+      "Set identical router IDs",
+      "Change the local process IDs to match only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ordinary neighbors must agree on area.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-804",
+    "topic": "connectivity",
+    "question": "Which TWO commands help investigate OSPF adjacency problems on IOS?",
+    "options": [
+      "show ip ospf neighbor",
+      "show ip ospf interface",
+      "show ip nat translations",
+      "show port-security address"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Neighbor and interface output reveal state, timers, area and network type.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-805",
+    "topic": "connectivity",
+    "question": "An OSPF router learns two intra-area routes to the same prefix with equal total cost. What may IOS install when ECMP is enabled and within limits?",
+    "options": [
+      "Neither next hop",
+      "Only the path with a lower source MAC",
+      "Always the route received most recently",
+      "Both next hops"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Equal-cost routes can be installed together.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-806",
+    "topic": "connectivity",
+    "question": "A primary static route has AD 1 and a backup route to the same prefix has AD 200. The primary becomes unusable and the backup next hop remains reachable. What happens?",
+    "options": [
+      "The backup must change its AD to zero",
+      "OSPF is automatically enabled",
+      "Backup may become installed",
+      "Both routes are permanently discarded"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The floating route becomes preferred among usable remaining sources.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-807",
+    "topic": "connectivity",
+    "question": "Which TWO inputs determine the basic OSPF interface cost when not explicitly configured?",
+    "options": [
+      "STP priority",
+      "Reference bandwidth",
+      "Interface bandwidth",
+      "DHCP lease duration"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Cost is calculated from reference bandwidth divided by interface bandwidth.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-808",
+    "topic": "connectivity",
+    "question": "An IPv4 router forwards a packet with TTL 1. What normally occurs?",
+    "options": [
+      "The router drops it and may send ICMP Time Exceeded",
+      "It forwards it with TTL 0",
+      "It resets TTL to 64",
+      "It changes TTL to an OSPF cost"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Forwarding would exhaust the TTL, preventing further forwarding.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-809",
+    "topic": "connectivity",
+    "question": "Which TWO routes are most specific for a single destination address in their respective IP versions?",
+    "options": [
+      "IPv6 /128",
+      "IPv4 /0",
+      "IPv6 /64",
+      "IPv4 /32"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "A full-length prefix matches exactly one address.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-810",
+    "topic": "connectivity",
+    "question": "A router's IPv4 routing table contains no default route. Can it still forward traffic to destinations with installed matching routes?",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A default route is unnecessary for destinations with explicit matching routes.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-811",
+    "topic": "connectivity",
+    "question": "An OSPF process ID has global significance and must be unique across every router.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The OSPF process ID is local; router IDs identify routers.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-812",
+    "topic": "fundamentals",
+    "question": "Which TWO are examples of IPv6 multicast addresses?",
+    "options": [
+      "FF02::1",
+      "FF02::2",
+      "FE80::1",
+      "2001:db8::1"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "IPv6 multicast addresses begin with FF.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-813",
+    "topic": "fundamentals",
+    "question": "Which TWO are ordinary private IPv4 address ranges?",
+    "options": [
+      "192.168.0.0/16",
+      "100.64.0.0/10",
+      "169.254.0.0/16",
+      "10.0.0.0/8"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "RFC 1918 includes 10/8 and 192.168/16; shared and link-local space are separate.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-814",
+    "topic": "fundamentals",
+    "question": "Which TWO are TCP header fields?",
+    "options": [
+      "Ethernet FCS",
+      "IPv4 TTL",
+      "Sequence number",
+      "Acknowledgment number"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "TCP uses sequence and acknowledgment numbers.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-815",
+    "topic": "fundamentals",
+    "question": "Which TWO are ordinary benefits of full-duplex switched Ethernet?",
+    "options": [
+      "Automatic IP address assignment",
+      "Simultaneous transmission and reception",
+      "No CSMA/CD collisions on the full-duplex link",
+      "Unlimited frame size"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Full duplex allows simultaneous two-way transmission without collision contention.",
+    "difficulty": "hard",
+    "type": "multi"
+  },
+  {
+    "id": "ccna-816",
+    "topic": "fundamentals",
+    "question": "A host with IPv4 address 192.0.2.10/24 needs to reach 192.0.2.200. Which destination does it ARP for assuming a normal directly connected subnet?",
+    "options": [
+      "192.0.2.200",
+      "Its default gateway only",
+      "192.0.2.255",
+      "192.0.2.0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Both addresses are in the same /24, so the host resolves its peer directly.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-817",
+    "topic": "fundamentals",
+    "question": "A host with IPv4 address 192.0.2.10/24 needs to reach 198.51.100.20 via gateway 192.0.2.1. Which address does it ARP for?",
+    "options": [
+      "198.51.100.20",
+      "192.0.2.255",
+      "198.51.100.0",
+      "192.0.2.1"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The next hop for off-subnet traffic is the local default gateway.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-818",
+    "topic": "fundamentals",
+    "question": "An IPv6 router fragments forwarded packets whenever they exceed the outbound MTU.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "IPv6 fragmentation is performed by sources, not forwarding routers.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-819",
+    "topic": "fundamentals",
+    "question": "An Ethernet broadcast frame can be forwarded through multiple switches in the same VLAN.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Layer 2 broadcasts may traverse forwarding links within their VLAN.",
+    "difficulty": "hard",
+    "type": "tf"
+  },
+  {
+    "id": "ccna-820",
+    "topic": "access",
+    "question": "For VLAN 100, SW-A has configured STP priority 8192 and MAC 0000.0000.0001; SW-B has priority 4096 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-821",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 100,101,102. Which IOS command removes only VLAN 101 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 101",
+      "switchport access vlan 101",
+      "no vlan 101",
+      "switchport trunk allowed vlan remove 101"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-822",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.32.0.0/26?",
+    "options": [
+      "permit host 10.32.0.0",
+      "permit 10.32.0.0 0.0.0.255",
+      "permit 10.32.0.0 0.0.0.63",
+      "permit 10.32.0.0 255.255.255.192"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-823",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.32.0.0/24 to host 192.0.2.10 on destination port 22?",
+    "options": [
+      "permit tcp 10.32.0.0 0.0.0.255 eq 22 host 192.0.2.10",
+      "permit tcp 10.32.0.0 0.0.0.255 host 192.0.2.10 eq 22",
+      "permit udp 10.32.0.0 0.0.0.255 host 192.0.2.10 eq 22",
+      "permit tcp host 192.0.2.10 10.32.0.0 0.0.0.255 eq 22"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-824",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.16.0.0/16 via next hop A (AD 10) and B (AD 15). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-825",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/0 has configured bandwidth 10 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "101",
+      "200",
+      "1",
+      "100"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-826",
+    "topic": "connectivity",
+    "question": "R1 has 10.32.0.0/16 via A, 10.32.64.0/18 via B, 10.32.80.0/20 via C and a default via D. Where will destination 10.32.80.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-827",
+    "topic": "services",
+    "question": "A DHCP pool has 64 eligible host addresses before exclusions. 4 are excluded, and 10 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "49",
+      "50",
+      "54",
+      "60"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 64 − 4 − 10 = 50.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-828",
+    "topic": "services",
+    "question": "Device R1 is configured to send syslog messages at severity 0 (emergency) and more severe. Which message is included?",
+    "options": [
+      "0 (emergency)",
+      "1 (alert)",
+      "2 (critical)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-829",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW1\",\"vlans\":[200,201,202],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "200",
+      "202",
+      "203",
+      "201"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-830",
+    "topic": "access",
+    "question": "For VLAN 101, SW-A has configured STP priority 12288 and MAC 0000.0000.0001; SW-B has priority 8192 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-831",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 101,102,103. Which IOS command removes only VLAN 102 without replacing the entire list?",
+    "options": [
+      "no vlan 102",
+      "switchport trunk allowed vlan remove 102",
+      "switchport trunk allowed vlan 102",
+      "switchport access vlan 102"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-832",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.36.0.32/27?",
+    "options": [
+      "permit 10.36.0.32 0.0.0.31",
+      "permit 10.36.0.32 255.255.255.224",
+      "permit host 10.36.0.32",
+      "permit 10.36.0.32 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-833",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.36.0.0/24 to host 192.0.2.11 on destination port 443?",
+    "options": [
+      "permit udp 10.36.0.0 0.0.0.255 host 192.0.2.11 eq 443",
+      "permit tcp host 192.0.2.11 10.36.0.0 0.0.0.255 eq 443",
+      "permit tcp 10.36.0.0 0.0.0.255 eq 443 host 192.0.2.11",
+      "permit tcp 10.36.0.0 0.0.0.255 host 192.0.2.11 eq 443"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-834",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.17.0.0/16 via next hop A (AD 13) and B (AD 18). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-835",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/1 has configured bandwidth 20 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "50",
+      "51",
+      "100"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-836",
+    "topic": "connectivity",
+    "question": "R1 has 10.36.0.0/16 via A, 10.36.64.0/18 via B, 10.36.80.0/20 via C and a default via D. Where will destination 10.36.81.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-837",
+    "topic": "services",
+    "question": "A DHCP pool has 66 eligible host addresses before exclusions. 5 are excluded, and 11 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "55",
+      "61",
+      "49",
+      "50"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 66 − 5 − 11 = 50.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-838",
+    "topic": "services",
+    "question": "Device R2 is configured to send syslog messages at severity 1 (alert) and more severe. Which message is included?",
+    "options": [
+      "3 (error)",
+      "None, syslog thresholds disable logging",
+      "0 (emergency)",
+      "2 (critical)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-839",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW2\",\"vlans\":[201,202,203],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "204",
+      "202",
+      "201",
+      "203"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-840",
+    "topic": "access",
+    "question": "For VLAN 102, SW-A has configured STP priority 16384 and MAC 0000.0000.0001; SW-B has priority 12288 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-841",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 102,103,104. Which IOS command removes only VLAN 103 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 103",
+      "switchport access vlan 103",
+      "no vlan 103",
+      "switchport trunk allowed vlan remove 103"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-842",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.40.0.32/28?",
+    "options": [
+      "permit host 10.40.0.32",
+      "permit 10.40.0.32 0.0.0.255",
+      "permit 10.40.0.32 0.0.0.15",
+      "permit 10.40.0.32 255.255.255.240"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-843",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.40.0.0/24 to host 192.0.2.12 on destination port 80?",
+    "options": [
+      "permit tcp 10.40.0.0 0.0.0.255 eq 80 host 192.0.2.12",
+      "permit tcp 10.40.0.0 0.0.0.255 host 192.0.2.12 eq 80",
+      "permit udp 10.40.0.0 0.0.0.255 host 192.0.2.12 eq 80",
+      "permit tcp host 192.0.2.12 10.40.0.0 0.0.0.255 eq 80"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-844",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.18.0.0/16 via next hop A (AD 16) and B (AD 21). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-845",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/2 has configured bandwidth 40 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "26",
+      "50",
+      "1",
+      "25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-846",
+    "topic": "connectivity",
+    "question": "R1 has 10.40.0.0/16 via A, 10.40.64.0/18 via B, 10.40.80.0/20 via C and a default via D. Where will destination 10.40.82.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-847",
+    "topic": "services",
+    "question": "A DHCP pool has 68 eligible host addresses before exclusions. 6 are excluded, and 12 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "49",
+      "50",
+      "56",
+      "62"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 68 − 6 − 12 = 50.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-848",
+    "topic": "services",
+    "question": "Device R3 is configured to send syslog messages at severity 2 (critical) and more severe. Which message is included?",
+    "options": [
+      "1 (alert)",
+      "3 (error)",
+      "4 (warning)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-849",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW3\",\"vlans\":[202,203,204],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "202",
+      "204",
+      "205",
+      "203"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-850",
+    "topic": "access",
+    "question": "For VLAN 103, SW-A has configured STP priority 20480 and MAC 0000.0000.0001; SW-B has priority 16384 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-851",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 103,104,105. Which IOS command removes only VLAN 104 without replacing the entire list?",
+    "options": [
+      "no vlan 104",
+      "switchport trunk allowed vlan remove 104",
+      "switchport trunk allowed vlan 104",
+      "switchport access vlan 104"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-852",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.44.0.24/29?",
+    "options": [
+      "permit 10.44.0.24 0.0.0.7",
+      "permit 10.44.0.24 255.255.255.248",
+      "permit host 10.44.0.24",
+      "permit 10.44.0.24 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-853",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.44.0.0/24 to host 192.0.2.13 on destination port 25?",
+    "options": [
+      "permit udp 10.44.0.0 0.0.0.255 host 192.0.2.13 eq 25",
+      "permit tcp host 192.0.2.13 10.44.0.0 0.0.0.255 eq 25",
+      "permit tcp 10.44.0.0 0.0.0.255 eq 25 host 192.0.2.13",
+      "permit tcp 10.44.0.0 0.0.0.255 host 192.0.2.13 eq 25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-854",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.19.0.0/16 via next hop A (AD 19) and B (AD 24). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-855",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/3 has configured bandwidth 100 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "10",
+      "11",
+      "20"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-856",
+    "topic": "connectivity",
+    "question": "R1 has 10.44.0.0/16 via A, 10.44.64.0/18 via B, 10.44.80.0/20 via C and a default via D. Where will destination 10.44.83.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-857",
+    "topic": "services",
+    "question": "A DHCP pool has 70 eligible host addresses before exclusions. 7 are excluded, and 13 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "57",
+      "63",
+      "49",
+      "50"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 70 − 7 − 13 = 50.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-858",
+    "topic": "services",
+    "question": "Device R4 is configured to send syslog messages at severity 3 (error) and more severe. Which message is included?",
+    "options": [
+      "5 (notification)",
+      "None, syslog thresholds disable logging",
+      "2 (critical)",
+      "4 (warning)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-859",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW4\",\"vlans\":[203,204,205],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "206",
+      "204",
+      "203",
+      "205"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-860",
+    "topic": "access",
+    "question": "For VLAN 104, SW-A has configured STP priority 8192 and MAC 0000.0000.0001; SW-B has priority 4096 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-861",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 104,105,106. Which IOS command removes only VLAN 105 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 105",
+      "switchport access vlan 105",
+      "no vlan 105",
+      "switchport trunk allowed vlan remove 105"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-862",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.48.0.0/26?",
+    "options": [
+      "permit host 10.48.0.0",
+      "permit 10.48.0.0 0.0.0.255",
+      "permit 10.48.0.0 0.0.0.63",
+      "permit 10.48.0.0 255.255.255.192"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-863",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.48.0.0/24 to host 192.0.2.14 on destination port 22?",
+    "options": [
+      "permit tcp 10.48.0.0 0.0.0.255 eq 22 host 192.0.2.14",
+      "permit tcp 10.48.0.0 0.0.0.255 host 192.0.2.14 eq 22",
+      "permit udp 10.48.0.0 0.0.0.255 host 192.0.2.14 eq 22",
+      "permit tcp host 192.0.2.14 10.48.0.0 0.0.0.255 eq 22"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-864",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.20.0.0/16 via next hop A (AD 22) and B (AD 27). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-865",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/4 has configured bandwidth 10 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "101",
+      "200",
+      "1",
+      "100"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-866",
+    "topic": "connectivity",
+    "question": "R1 has 10.48.0.0/16 via A, 10.48.64.0/18 via B, 10.48.80.0/20 via C and a default via D. Where will destination 10.48.84.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-867",
+    "topic": "services",
+    "question": "A DHCP pool has 72 eligible host addresses before exclusions. 4 are excluded, and 14 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "53",
+      "54",
+      "58",
+      "68"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 72 − 4 − 14 = 54.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-868",
+    "topic": "services",
+    "question": "Device R5 is configured to send syslog messages at severity 4 (warning) and more severe. Which message is included?",
+    "options": [
+      "3 (error)",
+      "5 (notification)",
+      "6 (informational)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-869",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW5\",\"vlans\":[204,205,206],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "204",
+      "206",
+      "207",
+      "205"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-870",
+    "topic": "access",
+    "question": "For VLAN 105, SW-A has configured STP priority 12288 and MAC 0000.0000.0001; SW-B has priority 8192 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-871",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 105,106,107. Which IOS command removes only VLAN 106 without replacing the entire list?",
+    "options": [
+      "no vlan 106",
+      "switchport trunk allowed vlan remove 106",
+      "switchport trunk allowed vlan 106",
+      "switchport access vlan 106"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-872",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.52.0.32/27?",
+    "options": [
+      "permit 10.52.0.32 0.0.0.31",
+      "permit 10.52.0.32 255.255.255.224",
+      "permit host 10.52.0.32",
+      "permit 10.52.0.32 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-873",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.52.0.0/24 to host 192.0.2.15 on destination port 443?",
+    "options": [
+      "permit udp 10.52.0.0 0.0.0.255 host 192.0.2.15 eq 443",
+      "permit tcp host 192.0.2.15 10.52.0.0 0.0.0.255 eq 443",
+      "permit tcp 10.52.0.0 0.0.0.255 eq 443 host 192.0.2.15",
+      "permit tcp 10.52.0.0 0.0.0.255 host 192.0.2.15 eq 443"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-874",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.21.0.0/16 via next hop A (AD 25) and B (AD 30). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-875",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/5 has configured bandwidth 20 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "50",
+      "51",
+      "100"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-876",
+    "topic": "connectivity",
+    "question": "R1 has 10.52.0.0/16 via A, 10.52.64.0/18 via B, 10.52.80.0/20 via C and a default via D. Where will destination 10.52.85.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-877",
+    "topic": "services",
+    "question": "A DHCP pool has 74 eligible host addresses before exclusions. 5 are excluded, and 15 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "59",
+      "69",
+      "53",
+      "54"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 74 − 5 − 15 = 54.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-878",
+    "topic": "services",
+    "question": "Device R6 is configured to send syslog messages at severity 5 (notification) and more severe. Which message is included?",
+    "options": [
+      "7 (debugging)",
+      "None, syslog thresholds disable logging",
+      "4 (warning)",
+      "6 (informational)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-879",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW6\",\"vlans\":[205,206,207],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "208",
+      "206",
+      "205",
+      "207"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-880",
+    "topic": "access",
+    "question": "For VLAN 106, SW-A has configured STP priority 16384 and MAC 0000.0000.0001; SW-B has priority 12288 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-881",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 106,107,108. Which IOS command removes only VLAN 107 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 107",
+      "switchport access vlan 107",
+      "no vlan 107",
+      "switchport trunk allowed vlan remove 107"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-882",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.56.0.32/28?",
+    "options": [
+      "permit host 10.56.0.32",
+      "permit 10.56.0.32 0.0.0.255",
+      "permit 10.56.0.32 0.0.0.15",
+      "permit 10.56.0.32 255.255.255.240"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-883",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.56.0.0/24 to host 192.0.2.16 on destination port 80?",
+    "options": [
+      "permit tcp 10.56.0.0 0.0.0.255 eq 80 host 192.0.2.16",
+      "permit tcp 10.56.0.0 0.0.0.255 host 192.0.2.16 eq 80",
+      "permit udp 10.56.0.0 0.0.0.255 host 192.0.2.16 eq 80",
+      "permit tcp host 192.0.2.16 10.56.0.0 0.0.0.255 eq 80"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-884",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.22.0.0/16 via next hop A (AD 28) and B (AD 33). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-885",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/6 has configured bandwidth 40 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "26",
+      "50",
+      "1",
+      "25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-886",
+    "topic": "connectivity",
+    "question": "R1 has 10.56.0.0/16 via A, 10.56.64.0/18 via B, 10.56.80.0/20 via C and a default via D. Where will destination 10.56.86.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-887",
+    "topic": "services",
+    "question": "A DHCP pool has 76 eligible host addresses before exclusions. 6 are excluded, and 16 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "53",
+      "54",
+      "60",
+      "70"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 76 − 6 − 16 = 54.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-888",
+    "topic": "services",
+    "question": "Device R7 is configured to send syslog messages at severity 6 (informational) and more severe. Which message is included?",
+    "options": [
+      "5 (notification)",
+      "7 (debugging)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-889",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW7\",\"vlans\":[206,207,208],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "206",
+      "208",
+      "209",
+      "207"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-890",
+    "topic": "access",
+    "question": "For VLAN 107, SW-A has configured STP priority 20480 and MAC 0000.0000.0001; SW-B has priority 16384 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-891",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 107,108,109. Which IOS command removes only VLAN 108 without replacing the entire list?",
+    "options": [
+      "no vlan 108",
+      "switchport trunk allowed vlan remove 108",
+      "switchport trunk allowed vlan 108",
+      "switchport access vlan 108"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-892",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.60.0.24/29?",
+    "options": [
+      "permit 10.60.0.24 0.0.0.7",
+      "permit 10.60.0.24 255.255.255.248",
+      "permit host 10.60.0.24",
+      "permit 10.60.0.24 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-893",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.60.0.0/24 to host 192.0.2.17 on destination port 25?",
+    "options": [
+      "permit udp 10.60.0.0 0.0.0.255 host 192.0.2.17 eq 25",
+      "permit tcp host 192.0.2.17 10.60.0.0 0.0.0.255 eq 25",
+      "permit tcp 10.60.0.0 0.0.0.255 eq 25 host 192.0.2.17",
+      "permit tcp 10.60.0.0 0.0.0.255 host 192.0.2.17 eq 25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-894",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.23.0.0/16 via next hop A (AD 31) and B (AD 36). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-895",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/7 has configured bandwidth 100 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "10",
+      "11",
+      "20"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-896",
+    "topic": "connectivity",
+    "question": "R1 has 10.60.0.0/16 via A, 10.60.64.0/18 via B, 10.60.80.0/20 via C and a default via D. Where will destination 10.60.87.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-897",
+    "topic": "services",
+    "question": "A DHCP pool has 78 eligible host addresses before exclusions. 7 are excluded, and 17 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "61",
+      "71",
+      "53",
+      "54"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 78 − 7 − 17 = 54.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-898",
+    "topic": "services",
+    "question": "Device R8 is configured to send syslog messages at severity 0 (emergency) and more severe. Which message is included?",
+    "options": [
+      "2 (critical)",
+      "None, syslog thresholds disable logging",
+      "0 (emergency)",
+      "1 (alert)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-899",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW8\",\"vlans\":[207,208,209],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "210",
+      "208",
+      "207",
+      "209"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-900",
+    "topic": "access",
+    "question": "For VLAN 108, SW-A has configured STP priority 8192 and MAC 0000.0000.0001; SW-B has priority 4096 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-901",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 108,109,110. Which IOS command removes only VLAN 109 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 109",
+      "switchport access vlan 109",
+      "no vlan 109",
+      "switchport trunk allowed vlan remove 109"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-902",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.64.0.0/26?",
+    "options": [
+      "permit host 10.64.0.0",
+      "permit 10.64.0.0 0.0.0.255",
+      "permit 10.64.0.0 0.0.0.63",
+      "permit 10.64.0.0 255.255.255.192"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-903",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.64.0.0/24 to host 192.0.2.18 on destination port 22?",
+    "options": [
+      "permit tcp 10.64.0.0 0.0.0.255 eq 22 host 192.0.2.18",
+      "permit tcp 10.64.0.0 0.0.0.255 host 192.0.2.18 eq 22",
+      "permit udp 10.64.0.0 0.0.0.255 host 192.0.2.18 eq 22",
+      "permit tcp host 192.0.2.18 10.64.0.0 0.0.0.255 eq 22"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-904",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.24.0.0/16 via next hop A (AD 34) and B (AD 39). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-905",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/8 has configured bandwidth 10 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "101",
+      "200",
+      "1",
+      "100"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-906",
+    "topic": "connectivity",
+    "question": "R1 has 10.64.0.0/16 via A, 10.64.64.0/18 via B, 10.64.80.0/20 via C and a default via D. Where will destination 10.64.88.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-907",
+    "topic": "services",
+    "question": "A DHCP pool has 80 eligible host addresses before exclusions. 4 are excluded, and 18 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "57",
+      "58",
+      "62",
+      "76"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 80 − 4 − 18 = 58.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-908",
+    "topic": "services",
+    "question": "Device R9 is configured to send syslog messages at severity 1 (alert) and more severe. Which message is included?",
+    "options": [
+      "0 (emergency)",
+      "2 (critical)",
+      "3 (error)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-909",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW9\",\"vlans\":[208,209,210],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "208",
+      "210",
+      "211",
+      "209"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-910",
+    "topic": "access",
+    "question": "For VLAN 109, SW-A has configured STP priority 12288 and MAC 0000.0000.0001; SW-B has priority 8192 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-911",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 109,110,111. Which IOS command removes only VLAN 110 without replacing the entire list?",
+    "options": [
+      "no vlan 110",
+      "switchport trunk allowed vlan remove 110",
+      "switchport trunk allowed vlan 110",
+      "switchport access vlan 110"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-912",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.68.0.32/27?",
+    "options": [
+      "permit 10.68.0.32 0.0.0.31",
+      "permit 10.68.0.32 255.255.255.224",
+      "permit host 10.68.0.32",
+      "permit 10.68.0.32 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-913",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.68.0.0/24 to host 192.0.2.19 on destination port 443?",
+    "options": [
+      "permit udp 10.68.0.0 0.0.0.255 host 192.0.2.19 eq 443",
+      "permit tcp host 192.0.2.19 10.68.0.0 0.0.0.255 eq 443",
+      "permit tcp 10.68.0.0 0.0.0.255 eq 443 host 192.0.2.19",
+      "permit tcp 10.68.0.0 0.0.0.255 host 192.0.2.19 eq 443"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-914",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.25.0.0/16 via next hop A (AD 37) and B (AD 42). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-915",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/9 has configured bandwidth 20 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "50",
+      "51",
+      "100"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-916",
+    "topic": "connectivity",
+    "question": "R1 has 10.68.0.0/16 via A, 10.68.64.0/18 via B, 10.68.80.0/20 via C and a default via D. Where will destination 10.68.89.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-917",
+    "topic": "services",
+    "question": "A DHCP pool has 82 eligible host addresses before exclusions. 5 are excluded, and 19 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "63",
+      "77",
+      "57",
+      "58"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 82 − 5 − 19 = 58.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-918",
+    "topic": "services",
+    "question": "Device R10 is configured to send syslog messages at severity 2 (critical) and more severe. Which message is included?",
+    "options": [
+      "4 (warning)",
+      "None, syslog thresholds disable logging",
+      "1 (alert)",
+      "3 (error)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-919",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW10\",\"vlans\":[209,210,211],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "212",
+      "210",
+      "209",
+      "211"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-920",
+    "topic": "access",
+    "question": "For VLAN 110, SW-A has configured STP priority 16384 and MAC 0000.0000.0001; SW-B has priority 12288 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-921",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 110,111,112. Which IOS command removes only VLAN 111 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 111",
+      "switchport access vlan 111",
+      "no vlan 111",
+      "switchport trunk allowed vlan remove 111"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-922",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.72.0.32/28?",
+    "options": [
+      "permit host 10.72.0.32",
+      "permit 10.72.0.32 0.0.0.255",
+      "permit 10.72.0.32 0.0.0.15",
+      "permit 10.72.0.32 255.255.255.240"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-923",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.72.0.0/24 to host 192.0.2.20 on destination port 80?",
+    "options": [
+      "permit tcp 10.72.0.0 0.0.0.255 eq 80 host 192.0.2.20",
+      "permit tcp 10.72.0.0 0.0.0.255 host 192.0.2.20 eq 80",
+      "permit udp 10.72.0.0 0.0.0.255 host 192.0.2.20 eq 80",
+      "permit tcp host 192.0.2.20 10.72.0.0 0.0.0.255 eq 80"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-924",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.26.0.0/16 via next hop A (AD 40) and B (AD 45). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-925",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/10 has configured bandwidth 40 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "26",
+      "50",
+      "1",
+      "25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-926",
+    "topic": "connectivity",
+    "question": "R1 has 10.72.0.0/16 via A, 10.72.64.0/18 via B, 10.72.80.0/20 via C and a default via D. Where will destination 10.72.90.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-927",
+    "topic": "services",
+    "question": "A DHCP pool has 84 eligible host addresses before exclusions. 6 are excluded, and 20 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "57",
+      "58",
+      "64",
+      "78"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 84 − 6 − 20 = 58.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-928",
+    "topic": "services",
+    "question": "Device R11 is configured to send syslog messages at severity 3 (error) and more severe. Which message is included?",
+    "options": [
+      "2 (critical)",
+      "4 (warning)",
+      "5 (notification)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-929",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW11\",\"vlans\":[210,211,212],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "210",
+      "212",
+      "213",
+      "211"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-930",
+    "topic": "access",
+    "question": "For VLAN 111, SW-A has configured STP priority 20480 and MAC 0000.0000.0001; SW-B has priority 16384 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-931",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 111,112,113. Which IOS command removes only VLAN 112 without replacing the entire list?",
+    "options": [
+      "no vlan 112",
+      "switchport trunk allowed vlan remove 112",
+      "switchport trunk allowed vlan 112",
+      "switchport access vlan 112"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-932",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.76.0.24/29?",
+    "options": [
+      "permit 10.76.0.24 0.0.0.7",
+      "permit 10.76.0.24 255.255.255.248",
+      "permit host 10.76.0.24",
+      "permit 10.76.0.24 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-933",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.76.0.0/24 to host 192.0.2.21 on destination port 25?",
+    "options": [
+      "permit udp 10.76.0.0 0.0.0.255 host 192.0.2.21 eq 25",
+      "permit tcp host 192.0.2.21 10.76.0.0 0.0.0.255 eq 25",
+      "permit tcp 10.76.0.0 0.0.0.255 eq 25 host 192.0.2.21",
+      "permit tcp 10.76.0.0 0.0.0.255 host 192.0.2.21 eq 25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-934",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.27.0.0/16 via next hop A (AD 43) and B (AD 48). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-935",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/11 has configured bandwidth 100 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "10",
+      "11",
+      "20"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-936",
+    "topic": "connectivity",
+    "question": "R1 has 10.76.0.0/16 via A, 10.76.64.0/18 via B, 10.76.80.0/20 via C and a default via D. Where will destination 10.76.91.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-937",
+    "topic": "services",
+    "question": "A DHCP pool has 86 eligible host addresses before exclusions. 7 are excluded, and 21 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "65",
+      "79",
+      "57",
+      "58"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 86 − 7 − 21 = 58.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-938",
+    "topic": "services",
+    "question": "Device R12 is configured to send syslog messages at severity 4 (warning) and more severe. Which message is included?",
+    "options": [
+      "6 (informational)",
+      "None, syslog thresholds disable logging",
+      "3 (error)",
+      "5 (notification)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-939",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW12\",\"vlans\":[211,212,213],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "214",
+      "212",
+      "211",
+      "213"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-940",
+    "topic": "access",
+    "question": "For VLAN 112, SW-A has configured STP priority 8192 and MAC 0000.0000.0001; SW-B has priority 4096 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-941",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 112,113,114. Which IOS command removes only VLAN 113 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 113",
+      "switchport access vlan 113",
+      "no vlan 113",
+      "switchport trunk allowed vlan remove 113"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-942",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.80.0.0/26?",
+    "options": [
+      "permit host 10.80.0.0",
+      "permit 10.80.0.0 0.0.0.255",
+      "permit 10.80.0.0 0.0.0.63",
+      "permit 10.80.0.0 255.255.255.192"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-943",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.80.0.0/24 to host 192.0.2.22 on destination port 22?",
+    "options": [
+      "permit tcp 10.80.0.0 0.0.0.255 eq 22 host 192.0.2.22",
+      "permit tcp 10.80.0.0 0.0.0.255 host 192.0.2.22 eq 22",
+      "permit udp 10.80.0.0 0.0.0.255 host 192.0.2.22 eq 22",
+      "permit tcp host 192.0.2.22 10.80.0.0 0.0.0.255 eq 22"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-944",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.28.0.0/16 via next hop A (AD 46) and B (AD 51). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-945",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/12 has configured bandwidth 10 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "101",
+      "200",
+      "1",
+      "100"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-946",
+    "topic": "connectivity",
+    "question": "R1 has 10.80.0.0/16 via A, 10.80.64.0/18 via B, 10.80.80.0/20 via C and a default via D. Where will destination 10.80.92.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-947",
+    "topic": "services",
+    "question": "A DHCP pool has 88 eligible host addresses before exclusions. 4 are excluded, and 22 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "61",
+      "62",
+      "66",
+      "84"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 88 − 4 − 22 = 62.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-948",
+    "topic": "services",
+    "question": "Device R13 is configured to send syslog messages at severity 5 (notification) and more severe. Which message is included?",
+    "options": [
+      "4 (warning)",
+      "6 (informational)",
+      "7 (debugging)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-949",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW13\",\"vlans\":[212,213,214],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "212",
+      "214",
+      "215",
+      "213"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-950",
+    "topic": "access",
+    "question": "For VLAN 113, SW-A has configured STP priority 12288 and MAC 0000.0000.0001; SW-B has priority 8192 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-951",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 113,114,115. Which IOS command removes only VLAN 114 without replacing the entire list?",
+    "options": [
+      "no vlan 114",
+      "switchport trunk allowed vlan remove 114",
+      "switchport trunk allowed vlan 114",
+      "switchport access vlan 114"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-952",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.84.0.32/27?",
+    "options": [
+      "permit 10.84.0.32 0.0.0.31",
+      "permit 10.84.0.32 255.255.255.224",
+      "permit host 10.84.0.32",
+      "permit 10.84.0.32 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-953",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.84.0.0/24 to host 192.0.2.23 on destination port 443?",
+    "options": [
+      "permit udp 10.84.0.0 0.0.0.255 host 192.0.2.23 eq 443",
+      "permit tcp host 192.0.2.23 10.84.0.0 0.0.0.255 eq 443",
+      "permit tcp 10.84.0.0 0.0.0.255 eq 443 host 192.0.2.23",
+      "permit tcp 10.84.0.0 0.0.0.255 host 192.0.2.23 eq 443"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-954",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.29.0.0/16 via next hop A (AD 49) and B (AD 54). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-955",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/13 has configured bandwidth 20 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "50",
+      "51",
+      "100"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-956",
+    "topic": "connectivity",
+    "question": "R1 has 10.84.0.0/16 via A, 10.84.64.0/18 via B, 10.84.80.0/20 via C and a default via D. Where will destination 10.84.93.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-957",
+    "topic": "services",
+    "question": "A DHCP pool has 90 eligible host addresses before exclusions. 5 are excluded, and 23 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "67",
+      "85",
+      "61",
+      "62"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 90 − 5 − 23 = 62.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-958",
+    "topic": "services",
+    "question": "Device R14 is configured to send syslog messages at severity 6 (informational) and more severe. Which message is included?",
+    "options": [
+      "7 (debugging)",
+      "None, syslog thresholds disable logging",
+      "5 (notification)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-959",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW14\",\"vlans\":[213,214,215],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "216",
+      "214",
+      "213",
+      "215"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-960",
+    "topic": "access",
+    "question": "For VLAN 114, SW-A has configured STP priority 16384 and MAC 0000.0000.0001; SW-B has priority 12288 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-961",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 114,115,116. Which IOS command removes only VLAN 115 without replacing the entire list?",
+    "options": [
+      "switchport trunk allowed vlan 115",
+      "switchport access vlan 115",
+      "no vlan 115",
+      "switchport trunk allowed vlan remove 115"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-962",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.88.0.32/28?",
+    "options": [
+      "permit host 10.88.0.32",
+      "permit 10.88.0.32 0.0.0.255",
+      "permit 10.88.0.32 0.0.0.15",
+      "permit 10.88.0.32 255.255.255.240"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-963",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.88.0.0/24 to host 192.0.2.24 on destination port 80?",
+    "options": [
+      "permit tcp 10.88.0.0 0.0.0.255 eq 80 host 192.0.2.24",
+      "permit tcp 10.88.0.0 0.0.0.255 host 192.0.2.24 eq 80",
+      "permit udp 10.88.0.0 0.0.0.255 host 192.0.2.24 eq 80",
+      "permit tcp host 192.0.2.24 10.88.0.0 0.0.0.255 eq 80"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-964",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.30.0.0/16 via next hop A (AD 52) and B (AD 57). Which route is preferred?",
+    "options": [
+      "A",
+      "B",
+      "Both equally",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-965",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/14 has configured bandwidth 40 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "26",
+      "50",
+      "1",
+      "25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-966",
+    "topic": "connectivity",
+    "question": "R1 has 10.88.0.0/16 via A, 10.88.64.0/18 via B, 10.88.80.0/20 via C and a default via D. Where will destination 10.88.94.15 be sent?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-967",
+    "topic": "services",
+    "question": "A DHCP pool has 92 eligible host addresses before exclusions. 6 are excluded, and 24 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "61",
+      "62",
+      "68",
+      "86"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Available = 92 − 6 − 24 = 62.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-968",
+    "topic": "services",
+    "question": "Device R15 is configured to send syslog messages at severity 0 (emergency) and more severe. Which message is included?",
+    "options": [
+      "0 (emergency)",
+      "1 (alert)",
+      "2 (critical)",
+      "None, syslog thresholds disable logging"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-969",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW15\",\"vlans\":[214,215,216],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "214",
+      "216",
+      "217",
+      "215"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-970",
+    "topic": "access",
+    "question": "For VLAN 115, SW-A has configured STP priority 20480 and MAC 0000.0000.0001; SW-B has priority 16384 and MAC 0000.0000.0002. Which wins root election if these are the only switches?",
+    "options": [
+      "Both",
+      "Neither",
+      "SW-B",
+      "SW-A"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bridge priority is compared before MAC address; the VLAN system ID is identical.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-971",
+    "topic": "access",
+    "question": "A trunk's allowed VLAN list is 115,116,117. Which IOS command removes only VLAN 116 without replacing the entire list?",
+    "options": [
+      "no vlan 116",
+      "switchport trunk allowed vlan remove 116",
+      "switchport trunk allowed vlan 116",
+      "switchport access vlan 116"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The remove keyword updates the existing trunk allowed VLAN list.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-972",
+    "topic": "security",
+    "question": "Which standard IPv4 ACL entry permits exactly the source subnet 10.92.0.24/29?",
+    "options": [
+      "permit 10.92.0.24 0.0.0.7",
+      "permit 10.92.0.24 255.255.255.248",
+      "permit host 10.92.0.24",
+      "permit 10.92.0.24 0.0.0.255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The wildcard is the inverse of the subnet mask, and the base address is aligned.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-973",
+    "topic": "security",
+    "question": "Which extended ACL entry permits TCP from 10.92.0.0/24 to host 192.0.2.25 on destination port 25?",
+    "options": [
+      "permit udp 10.92.0.0 0.0.0.255 host 192.0.2.25 eq 25",
+      "permit tcp host 192.0.2.25 10.92.0.0 0.0.0.255 eq 25",
+      "permit tcp 10.92.0.0 0.0.0.255 eq 25 host 192.0.2.25",
+      "permit tcp 10.92.0.0 0.0.0.255 host 192.0.2.25 eq 25"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Match protocol, source subnet, destination host and destination port in that order.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-974",
+    "topic": "connectivity",
+    "question": "R1 has two eligible static routes for 172.31.0.0/16 via next hop A (AD 55) and B (AD 60). Which route is preferred?",
+    "options": [
+      "Both equally",
+      "Neither",
+      "A",
+      "B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "For the same prefix, lower administrative distance is preferred.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-975",
+    "topic": "connectivity",
+    "question": "An OSPF router uses a reference bandwidth of 1000 Mbps. Interface Gi0/15 has configured bandwidth 100 Mbps and no explicit cost. What is its OSPF cost?",
+    "options": [
+      "1",
+      "10",
+      "11",
+      "20"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cost is reference bandwidth divided by interface bandwidth.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-976",
+    "topic": "connectivity",
+    "question": "R1 has 10.92.0.0/16 via A, 10.92.64.0/18 via B, 10.92.80.0/20 via C and a default via D. Where will destination 10.92.95.15 be sent?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The destination matches the /20, which is more specific than /18, /16 and /0.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-977",
+    "topic": "services",
+    "question": "A DHCP pool has 94 eligible host addresses before exclusions. 7 are excluded, and 25 other addresses are actively leased. Assuming no conflicts or reservations, how many remain available?",
+    "options": [
+      "69",
+      "87",
+      "61",
+      "62"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Available = 94 − 7 − 25 = 62.",
+    "difficulty": "hard",
+    "type": "single"
+  },
+  {
+    "id": "ccna-978",
+    "topic": "services",
+    "question": "Device R16 is configured to send syslog messages at severity 1 (alert) and more severe. Which message is included?",
+    "options": [
+      "3 (error)",
+      "None, syslog thresholds disable logging",
+      "0 (emergency)",
+      "2 (critical)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Numerically lower severity levels are more severe and are included by the threshold.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-979",
+    "topic": "automation",
+    "question": "A controller returns {\"device\":\"SW16\",\"vlans\":[215,216,217],\"enabled\":true}. What is the second element of the vlans array?",
+    "options": [
+      "218",
+      "216",
+      "215",
+      "217"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON arrays are ordered; the second entry is at zero-based index 1.",
+    "difficulty": "medium",
+    "type": "single"
   }
 ];
