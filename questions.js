@@ -8198,5 +8198,4544 @@ window.CCNA_QUESTIONS = [
     "explanation": "/21 provides 2046 usable addresses, while the next longer prefix provides 1022.",
     "difficulty": "hard",
     "type": "single"
+  },
+  {
+    "id": "ccna-479",
+    "topic": "fundamentals",
+    "question": "What is the maximum normal Ethernet payload MTU without jumbo frames?",
+    "options": [
+      "9000 bytes",
+      "1500 bytes",
+      "1518 bytes",
+      "1522 bytes"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The standard IP MTU on Ethernet is 1500 bytes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-480",
+    "topic": "fundamentals",
+    "question": "What is the minimum ordinary Ethernet frame length including FCS but excluding preamble?",
+    "options": [
+      "64 bytes",
+      "46 bytes",
+      "60 bytes",
+      "128 bytes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The minimum Ethernet frame is 64 bytes including the FCS.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-481",
+    "topic": "fundamentals",
+    "question": "Which Ethernet field identifies IPv4 versus IPv6 in Ethernet II?",
+    "options": [
+      "FCS",
+      "Preamble",
+      "Source MAC",
+      "EtherType"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "EtherType identifies the encapsulated protocol.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-482",
+    "topic": "fundamentals",
+    "question": "What does a router ordinarily rewrite when forwarding an Ethernet-encapsulated IPv4 packet to another Ethernet link?",
+    "options": [
+      "TCP ports always",
+      "Application payload",
+      "Source and destination Ethernet MAC addresses",
+      "Both IP addresses regardless of NAT"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Each routed Ethernet hop uses a new link-layer header.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-483",
+    "topic": "fundamentals",
+    "question": "What is the purpose of the Ethernet preamble?",
+    "options": [
+      "TCP retransmission",
+      "Receiver synchronization",
+      "VLAN identification",
+      "IP error reporting"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The preamble synchronizes the receiver before the frame.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-484",
+    "topic": "fundamentals",
+    "question": "Which topology uses access, distribution and core tiers?",
+    "options": [
+      "Three-tier campus",
+      "Spine-leaf only",
+      "Point-to-point WAN",
+      "Collapsed core"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A three-tier campus separates all three roles.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-485",
+    "topic": "fundamentals",
+    "question": "Which network device primarily filters flows based on security policy?",
+    "options": [
+      "Passive patch panel",
+      "Repeater",
+      "Unmanaged hub",
+      "Firewall"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Firewalls enforce traffic policy.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-486",
+    "topic": "fundamentals",
+    "question": "Which type of copper Ethernet interference is caused by signals coupling between wire pairs?",
+    "options": [
+      "Optical attenuation",
+      "Route recursion",
+      "Crosstalk",
+      "Modal dispersion"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Crosstalk is unwanted coupling between adjacent circuits.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-487",
+    "topic": "fundamentals",
+    "question": "What does an interface input queue drop generally suggest?",
+    "options": [
+      "VLAN number exceeds 4094",
+      "Traffic exceeds available processing or buffer capacity",
+      "DNS record missing",
+      "NTP clock drift only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Queue drops can occur during congestion.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-488",
+    "topic": "fundamentals",
+    "question": "Which IEEE standard defines 10GBASE-SR optical Ethernet?",
+    "options": [
+      "802.3",
+      "802.11",
+      "802.1X",
+      "802.1D"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "10 Gigabit Ethernet is defined within IEEE 802.3.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-489",
+    "topic": "fundamentals",
+    "question": "What does 1000BASE-T normally use?",
+    "options": [
+      "Single-mode fibre",
+      "One coaxial conductor",
+      "Two optical wavelengths",
+      "Four twisted copper pairs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "1000BASE-T uses four balanced twisted pairs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-490",
+    "topic": "fundamentals",
+    "question": "What is the usual maximum channel length for 1000BASE-T over compliant copper cabling?",
+    "options": [
+      "300 metres",
+      "1000 metres",
+      "100 metres",
+      "10 metres"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A standards-compliant twisted-pair channel is normally limited to 100 m.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-491",
+    "topic": "fundamentals",
+    "question": "Which wireless band generally experiences more attenuation through walls, all else equal?",
+    "options": [
+      "Frequency never matters",
+      "5 GHz compared with 2.4 GHz",
+      "2.4 GHz compared with 5 GHz",
+      "Both always identical"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Higher frequencies generally have greater propagation loss.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-492",
+    "topic": "fundamentals",
+    "question": "What is the meaning of RSSI in wireless networking?",
+    "options": [
+      "Received signal strength indicator",
+      "Routing session state identifier",
+      "Radio security service interface",
+      "Remote switch system index"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "RSSI represents received signal strength.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-493",
+    "topic": "fundamentals",
+    "question": "Which wireless metric compares received signal strength to background noise?",
+    "options": [
+      "MTU",
+      "TTL",
+      "CRC",
+      "SNR"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Signal-to-noise ratio measures signal relative to noise.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-494",
+    "topic": "fundamentals",
+    "question": "What is a hidden-node problem in Wi-Fi?",
+    "options": [
+      "DHCP server is hidden",
+      "AP has no IP address",
+      "Stations cannot hear each other but contend for the same AP",
+      "SSID is not broadcast"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Hidden stations can transmit simultaneously and collide at the AP.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-495",
+    "topic": "fundamentals",
+    "question": "Which medium access method is commonly used by Wi-Fi?",
+    "options": [
+      "OSPF SPF",
+      "CSMA/CA",
+      "CSMA/CD on full duplex",
+      "Token ring"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Wi-Fi uses collision avoidance rather than collision detection.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-496",
+    "topic": "fundamentals",
+    "question": "Which IPv6 address represents the unspecified address?",
+    "options": [
+      "::",
+      "::1",
+      "FF02::1",
+      "FE80::1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "All-zero IPv6 address indicates unspecified source or address.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-497",
+    "topic": "fundamentals",
+    "question": "Which IPv6 multicast address reaches all nodes on the local link?",
+    "options": [
+      "FF02::2",
+      "FF05::1",
+      "FE80::1",
+      "FF02::1"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FF02::1 is link-local all-nodes multicast.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-498",
+    "topic": "fundamentals",
+    "question": "Which IPv6 multicast address reaches all routers on the local link?",
+    "options": [
+      "FF01::1",
+      "FC00::2",
+      "FF02::2",
+      "FF02::1"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "FF02::2 is link-local all-routers multicast.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-499",
+    "topic": "fundamentals",
+    "question": "Which prefix is reserved for IPv6 unique local addresses?",
+    "options": [
+      "2001:db8::/32",
+      "FC00::/7",
+      "FE80::/10",
+      "FF00::/8"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Unique local addresses occupy FC00::/7.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-500",
+    "topic": "fundamentals",
+    "question": "Which IPv6 mechanism supplies prefix information for SLAAC?",
+    "options": [
+      "Router Advertisement",
+      "ARP reply",
+      "DNS PTR",
+      "TCP SYN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Router Advertisements can carry autonomous prefix information.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-501",
+    "topic": "fundamentals",
+    "question": "Which ICMPv6 message may a host send to request a Router Advertisement?",
+    "options": [
+      "Neighbor Advertisement",
+      "Echo Reply",
+      "Packet Too Big",
+      "Router Solicitation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Router Solicitation requests immediate router advertisements.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-502",
+    "topic": "fundamentals",
+    "question": "What does Duplicate Address Detection test?",
+    "options": [
+      "Whether TCP port is open",
+      "Whether a VLAN is trunked",
+      "Whether a tentative IPv6 address is already in use on the link",
+      "Whether a DNS name exists"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "DAD uses Neighbor Solicitation to detect duplicates.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-503",
+    "topic": "fundamentals",
+    "question": "Which IPv4 range is reserved for loopback?",
+    "options": [
+      "100.64.0.0/10",
+      "127.0.0.0/8",
+      "169.254.0.0/16",
+      "224.0.0.0/4"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The entire 127/8 range is reserved for loopback.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-504",
+    "topic": "fundamentals",
+    "question": "Which IPv4 block is reserved for multicast?",
+    "options": [
+      "224.0.0.0/4",
+      "240.0.0.0/4",
+      "192.168.0.0/16",
+      "127.0.0.0/8"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Class D address space is used for multicast.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-505",
+    "topic": "fundamentals",
+    "question": "Which IPv4 range is designated shared address space for carrier-grade NAT?",
+    "options": [
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "100.64.0.0/10"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "RFC 6598 reserves 100.64/10 for shared address space.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-506",
+    "topic": "fundamentals",
+    "question": "What is a broadcast domain?",
+    "options": [
+      "A single TCP connection",
+      "All interfaces on a router",
+      "A set of devices reachable by a Layer 2 broadcast",
+      "Every host on the internet"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "VLANs normally define separate broadcast domains.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-507",
+    "topic": "fundamentals",
+    "question": "What is a collision domain in switched half-duplex Ethernet?",
+    "options": [
+      "A DNS zone",
+      "A segment on which simultaneous transmissions can collide",
+      "Every VLAN in a campus",
+      "An entire routed WAN"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Switch ports separate collision domains.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-508",
+    "topic": "fundamentals",
+    "question": "Which field limits IPv6 packet forwarding lifetime?",
+    "options": [
+      "Hop Limit",
+      "Flow Label",
+      "Traffic Class",
+      "Payload Length"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Routers decrement Hop Limit on forwarding.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-509",
+    "topic": "fundamentals",
+    "question": "What happens to an IPv6 packet that exceeds the next-hop MTU?",
+    "options": [
+      "Router fragments it",
+      "Switch divides it into TCP segments",
+      "Router increases link MTU",
+      "Router drops it and normally sends ICMPv6 Packet Too Big"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "IPv6 routers do not fragment forwarded packets.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-510",
+    "topic": "fundamentals",
+    "question": "What does a virtual switch in a hypervisor provide?",
+    "options": [
+      "DNS root service",
+      "Physical optical conversion",
+      "Layer 2 connectivity for virtual NICs",
+      "CPU instruction emulation only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Virtual switches connect virtual interfaces and uplinks.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-511",
+    "topic": "fundamentals",
+    "question": "What is the main distinction between a Layer 2 and a Layer 3 switch?",
+    "options": [
+      "Layer 2 switches require wireless",
+      "Layer 3 switch can route IP traffic between networks",
+      "Layer 2 switches cannot learn MAC addresses",
+      "Layer 3 switches never forward Ethernet"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Layer 3 switching adds routing functionality.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-512",
+    "topic": "fundamentals",
+    "question": "What is the purpose of a patch panel?",
+    "options": [
+      "Organize and terminate permanent cabling",
+      "Forward IP packets",
+      "Provide NAT mappings",
+      "Issue DHCP addresses"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Patch panels are passive cabling infrastructure.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-513",
+    "topic": "access",
+    "question": "Which IOS command shows detailed switchport administrative and operational modes?",
+    "options": [
+      "show ip interface brief",
+      "show ip route",
+      "show ntp status",
+      "show interfaces switchport"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Switchport output includes access, trunk and negotiation details.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-514",
+    "topic": "access",
+    "question": "Which IOS command disables DTP negotiation on a statically configured trunk?",
+    "options": [
+      "no cdp run",
+      "switchport mode dynamic auto",
+      "switchport nonegotiate",
+      "no switchport"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "nonegotiate suppresses DTP messages on supported ports.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-515",
+    "topic": "access",
+    "question": "Two DTP-capable ports are both dynamic auto. What normally occurs?",
+    "options": [
+      "Both ports become routed",
+      "No trunk forms",
+      "Trunk forms immediately",
+      "LACP bundle forms"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Dynamic auto waits for a trunk negotiation initiator.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-516",
+    "topic": "access",
+    "question": "Which DTP combination normally negotiates a trunk?",
+    "options": [
+      "Dynamic desirable and dynamic auto",
+      "Dynamic auto and dynamic auto",
+      "Access and access",
+      "Routed and access"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Desirable actively negotiates trunking.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-517",
+    "topic": "access",
+    "question": "Which VLAN ID is reserved and cannot be assigned as an ordinary VLAN?",
+    "options": [
+      "4000",
+      "100",
+      "4094",
+      "4095"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "VLAN IDs 0 and 4095 are reserved.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-518",
+    "topic": "access",
+    "question": "How many bits are allocated to the VLAN identifier in an 802.1Q tag?",
+    "options": [
+      "16",
+      "24",
+      "12",
+      "8"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The VLAN ID occupies 12 bits.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-519",
+    "topic": "access",
+    "question": "How many bytes does a standard 802.1Q tag add to an Ethernet frame?",
+    "options": [
+      "12",
+      "4",
+      "2",
+      "8"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The TPID and TCI together add four bytes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-520",
+    "topic": "access",
+    "question": "Which 802.1Q field provides Layer 2 priority marking?",
+    "options": [
+      "PCP",
+      "VID",
+      "FCS",
+      "EtherType payload"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Priority Code Point is a three-bit field.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-521",
+    "topic": "access",
+    "question": "Which command removes a VLAN from the global VLAN database on IOS?",
+    "options": [
+      "no switchport access vlan 30",
+      "clear vlan interface 30",
+      "shutdown vlan 30",
+      "no vlan 30"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The global no vlan command deletes the VLAN.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-522",
+    "topic": "access",
+    "question": "What is a common result when an access port is assigned to a deleted VLAN?",
+    "options": [
+      "It becomes an LACP member",
+      "It always moves to native VLAN",
+      "The port becomes inactive for that VLAN",
+      "It automatically routes traffic"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The assigned VLAN must exist for ordinary switching.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-523",
+    "topic": "access",
+    "question": "What is the purpose of the STP extended system ID?",
+    "options": [
+      "Identify DHCP relay",
+      "Incorporate a VLAN or instance identifier into the bridge ID",
+      "Store router IPv4 address",
+      "Increase Ethernet MTU"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The bridge ID includes a system ID extension.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-524",
+    "topic": "access",
+    "question": "In default per-VLAN STP, which priority increments can be configured with extended system ID?",
+    "options": [
+      "4096",
+      "1",
+      "256",
+      "1024"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority uses four high-order bits, in steps of 4096.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-525",
+    "topic": "access",
+    "question": "On the root bridge, what role do its ordinary active STP ports normally have?",
+    "options": [
+      "Root",
+      "Alternate",
+      "Backup",
+      "Designated"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The root bridge is designated for its directly connected segments in ordinary topology.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-526",
+    "topic": "access",
+    "question": "What happens when a superior BPDU arrives on a Root Guard port?",
+    "options": [
+      "Port deletes its VLAN",
+      "Switch disables routing globally",
+      "Port enters root-inconsistent state",
+      "Port immediately becomes root port"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Root Guard prevents a superior root from being accepted on that port.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-527",
+    "topic": "access",
+    "question": "Which feature protects against a unidirectional failure causing an STP blocking port to forward unexpectedly?",
+    "options": [
+      "NAT overload",
+      "Loop Guard",
+      "PortFast",
+      "DHCP relay"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Loop Guard prevents unexpected forwarding when BPDUs stop arriving.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-528",
+    "topic": "access",
+    "question": "Which command displays STP information for VLAN 20?",
+    "options": [
+      "show spanning-tree vlan 20",
+      "show vlan id 20 only",
+      "show ip route vlan 20",
+      "show etherchannel vlan 20"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The spanning-tree command shows root and port information.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-529",
+    "topic": "access",
+    "question": "What does RSTP use for rapid convergence on point-to-point links?",
+    "options": [
+      "DHCP DORA",
+      "TCP slow start",
+      "NAT translations",
+      "Proposal and agreement mechanism"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "RSTP synchronizes port roles through proposal/agreement.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-530",
+    "topic": "access",
+    "question": "Which traditional STP states are combined into RSTP discarding?",
+    "options": [
+      "Forwarding and listening",
+      "Learning and disabled only",
+      "Disabled, blocking and listening",
+      "Learning and forwarding"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "RSTP simplifies non-forwarding states into discarding.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-531",
+    "topic": "access",
+    "question": "What does a Cisco EtherChannel summary flag P typically identify for a member port?",
+    "options": [
+      "Down physical port",
+      "Bundled in port-channel",
+      "Standalone routed interface",
+      "Suspended member"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "P identifies a member bundled in the port-channel.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-532",
+    "topic": "access",
+    "question": "What is the usual Cisco LACP mode that forces an EtherChannel without negotiation?",
+    "options": [
+      "on",
+      "active",
+      "passive",
+      "desirable"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mode on statically bundles links without LACP or PAgP.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-533",
+    "topic": "access",
+    "question": "Which command displays LACP neighbor information?",
+    "options": [
+      "show cdp traffic",
+      "show ip ospf neighbor",
+      "show interfaces status",
+      "show lacp neighbor"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "LACP neighbor output shows partner details.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-534",
+    "topic": "access",
+    "question": "What should be configured consistently on a Layer 2 port-channel and its members?",
+    "options": [
+      "Different duplex per member",
+      "Unique IP per member",
+      "Trunk or access VLAN settings",
+      "Different native VLAN per member"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Compatible switchport settings are required for bundling.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-535",
+    "topic": "access",
+    "question": "Why may one large flow use only one EtherChannel member link?",
+    "options": [
+      "All links use different VLANs",
+      "Hash-based load balancing keeps a flow on one member",
+      "LACP always disables other links",
+      "STP blocks every member except one"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Hashing commonly maintains flow ordering.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-536",
+    "topic": "access",
+    "question": "Which command enables LLDP globally on supported IOS switches?",
+    "options": [
+      "lldp run",
+      "cdp run",
+      "lldp enable interface global",
+      "ip lldp"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "lldp run enables LLDP globally.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-537",
+    "topic": "access",
+    "question": "Which LLDP command disables sending advertisements on one interface?",
+    "options": [
+      "no lldp run",
+      "no cdp enable",
+      "no lldp receive",
+      "no lldp transmit"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Transmit controls outgoing LLDP advertisements.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-538",
+    "topic": "access",
+    "question": "What is a possible security reason to disable CDP on untrusted access ports?",
+    "options": [
+      "Disable DHCP attacks completely",
+      "Encrypt user traffic",
+      "Reduce exposure of device information",
+      "Prevent every Layer 2 loop"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Discovery advertisements can disclose device details.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-539",
+    "topic": "access",
+    "question": "Which protocol carries information about a voice VLAN to many IP phones?",
+    "options": [
+      "IPsec",
+      "LLDP-MED",
+      "OSPF",
+      "NTP"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "LLDP-MED supports network policy advertisement.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-540",
+    "topic": "access",
+    "question": "Which AP mode primarily scans for wireless interference and rogue devices rather than serving ordinary clients?",
+    "options": [
+      "Monitor",
+      "Local",
+      "Bridge only",
+      "FlexConnect local switching"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Monitor-mode APs focus on scanning.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-541",
+    "topic": "access",
+    "question": "Which wireless design allows an AP to forward client traffic locally while centrally managed?",
+    "options": [
+      "Central switching only",
+      "Standalone Ethernet hub",
+      "OSPF passive interface",
+      "FlexConnect local switching"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "FlexConnect can switch selected WLANs at the branch.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-542",
+    "topic": "access",
+    "question": "What is a lightweight AP's main management relationship?",
+    "options": [
+      "DNS assigns radio channels",
+      "STP selects SSIDs",
+      "A WLC controls its configuration and operation",
+      "Each client manages AP routing"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A controller manages lightweight APs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-543",
+    "topic": "access",
+    "question": "What is a typical purpose of a distribution system in Wi-Fi?",
+    "options": [
+      "Determine subnet masks",
+      "Connect basic service sets to the wider network",
+      "Encrypt every IP header",
+      "Replace DHCP"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The distribution system interconnects wireless cells and wired networks.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-544",
+    "topic": "access",
+    "question": "Which 802.11 service set uses infrastructure APs and a shared SSID across multiple BSSs?",
+    "options": [
+      "ESS",
+      "IBSS only",
+      "VLAN trunk",
+      "OSPF area"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "An extended service set joins multiple basic service sets.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-545",
+    "topic": "access",
+    "question": "What is a typical advantage of 5 GHz Wi-Fi over crowded 2.4 GHz deployments?",
+    "options": [
+      "Always greater coverage through walls",
+      "Never subject to interference",
+      "No regulatory restrictions",
+      "More available non-overlapping channels, depending on region"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "5 GHz generally provides more usable channel choices.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-546",
+    "topic": "access",
+    "question": "What is the purpose of DFS in applicable 5 GHz channels?",
+    "options": [
+      "Select default gateway",
+      "Encrypt data frames",
+      "Avoid interference with radar systems",
+      "Assign DHCP addresses"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Dynamic Frequency Selection detects radar and changes channels when required.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-547",
+    "topic": "access",
+    "question": "What is a channel-width trade-off in wireless design?",
+    "options": [
+      "Width has no impact on spectrum use",
+      "Wider channels can increase throughput but reduce channel reuse opportunities",
+      "Wider channels always eliminate interference",
+      "Narrower channels always double throughput"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Wider channels consume more spectrum.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-548",
+    "topic": "access",
+    "question": "What is the primary purpose of wireless roaming?",
+    "options": [
+      "Allow a client to move between APs while maintaining connectivity",
+      "Change the client's MAC every packet",
+      "Route between OSPF areas",
+      "Disable authentication"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Roaming supports mobility within a wireless deployment.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-549",
+    "topic": "access",
+    "question": "Which wireless architecture uses independently configured APs without a central WLC?",
+    "options": [
+      "Lightweight AP only",
+      "CAPWAP tunnel only",
+      "Spine-leaf",
+      "Autonomous AP"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Autonomous APs manage their own configuration.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-550",
+    "topic": "access",
+    "question": "Which controller interface commonly provides an IP address for WLC administration?",
+    "options": [
+      "Client radio antenna",
+      "Native VLAN tag",
+      "Management interface",
+      "Console-only interface"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The management interface supports controller management.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-551",
+    "topic": "access",
+    "question": "Which CAPWAP UDP port carries control messages?",
+    "options": [
+      "4789",
+      "5246",
+      "5247",
+      "1812"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "CAPWAP control uses UDP 5246.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-552",
+    "topic": "access",
+    "question": "Which CAPWAP UDP port carries data messages?",
+    "options": [
+      "5247",
+      "5246",
+      "1813",
+      "67"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CAPWAP data uses UDP 5247.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-553",
+    "topic": "access",
+    "question": "What is the purpose of a WLAN-to-VLAN mapping?",
+    "options": [
+      "Change client TCP ports",
+      "Assign STP root bridge",
+      "Convert Wi-Fi into IPsec",
+      "Associate client traffic with the intended Layer 2 network"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "WLAN mapping determines client network placement.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-554",
+    "topic": "access",
+    "question": "Which command verifies a switch interface's speed and duplex on common IOS Catalyst platforms?",
+    "options": [
+      "show access-lists",
+      "show spanning-tree root",
+      "show interfaces status",
+      "show ip route"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Interface status includes speed and duplex.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-555",
+    "topic": "access",
+    "question": "A switch interface shows err-disabled due to BPDU Guard. What should happen before re-enabling it?",
+    "options": [
+      "Increase OSPF cost",
+      "Remove the unexpected BPDU source or correct the topology",
+      "Disable all STP in the campus",
+      "Change DNS server"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Correct the cause before restoring the protected interface.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-556",
+    "topic": "connectivity",
+    "question": "What is the purpose of a routing table's gateway of last resort?",
+    "options": [
+      "Provide a default forwarding path when no more specific route matches",
+      "Always override all connected routes",
+      "Select the STP root",
+      "Resolve DNS names"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A default route is used only when no longer prefix matches.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-557",
+    "topic": "connectivity",
+    "question": "Which IOS route code identifies an EIGRP-learned route?",
+    "options": [
+      "O",
+      "R",
+      "B",
+      "D"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "D identifies EIGRP routes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-558",
+    "topic": "connectivity",
+    "question": "Which IOS route code identifies a BGP-learned route?",
+    "options": [
+      "S",
+      "L",
+      "B",
+      "D"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "B denotes BGP.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-559",
+    "topic": "connectivity",
+    "question": "Which IOS route code identifies RIP routes?",
+    "options": [
+      "D",
+      "R",
+      "O",
+      "C"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "R identifies RIP.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-560",
+    "topic": "connectivity",
+    "question": "Which IOS route code suffix marks a candidate default route?",
+    "options": [
+      "*",
+      "+",
+      "#",
+      "!"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "An asterisk denotes a candidate default route.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-561",
+    "topic": "connectivity",
+    "question": "What is the default Cisco administrative distance of internal EIGRP?",
+    "options": [
+      "110",
+      "120",
+      "170",
+      "90"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Internal EIGRP uses AD 90.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-562",
+    "topic": "connectivity",
+    "question": "What is the default Cisco administrative distance of RIP?",
+    "options": [
+      "90",
+      "20",
+      "120",
+      "110"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "RIP defaults to AD 120.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-563",
+    "topic": "connectivity",
+    "question": "What is the default Cisco administrative distance of external BGP?",
+    "options": [
+      "90",
+      "20",
+      "200",
+      "110"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "eBGP has AD 20 by default.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-564",
+    "topic": "connectivity",
+    "question": "What does administrative distance of 255 indicate on IOS?",
+    "options": [
+      "Route source is not usable for installation",
+      "Highest preference",
+      "Directly connected network",
+      "Default OSPF metric"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "AD 255 means the source is considered unreachable.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-565",
+    "topic": "connectivity",
+    "question": "Which configuration creates a floating static route with AD 200?",
+    "options": [
+      "ip route 192.0.2.0 255.255.255.0 200 10.0.0.2",
+      "ip route 192.0.2.0 0.0.0.255 10.0.0.2 200",
+      "ip route 192.0.2.0 255.255.255.0 10.0.0.2",
+      "ip route 192.0.2.0 255.255.255.0 10.0.0.2 200"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The final optional number sets administrative distance.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-566",
+    "topic": "connectivity",
+    "question": "Which static route type explicitly specifies both outgoing interface and next hop?",
+    "options": [
+      "Dynamic route",
+      "Local host route",
+      "Fully specified static route",
+      "Recursive static route only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A fully specified route provides both forwarding details.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-567",
+    "topic": "connectivity",
+    "question": "What is a host route's IPv4 prefix length?",
+    "options": [
+      "/0",
+      "/32",
+      "/31",
+      "/24"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A /32 identifies one exact IPv4 destination.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-568",
+    "topic": "connectivity",
+    "question": "What is a host route's IPv6 prefix length?",
+    "options": [
+      "/128",
+      "/64",
+      "/127",
+      "/0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A /128 identifies one exact IPv6 destination.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-569",
+    "topic": "connectivity",
+    "question": "Which IOS command shows IPv4 interface addresses and basic interface states?",
+    "options": [
+      "show interfaces trunk",
+      "show mac address-table",
+      "show ip ospf database",
+      "show ip interface brief"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The brief output lists interface IP and status/protocol.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-570",
+    "topic": "connectivity",
+    "question": "An interface displays up/down in show ip interface brief. What does that mean?",
+    "options": [
+      "Both layers up",
+      "IP routing disabled globally",
+      "Physical/interface status up, line protocol down",
+      "Administrative shutdown"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The first status and line protocol represent different layers.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-571",
+    "topic": "connectivity",
+    "question": "Which OSPF packet type discovers and maintains neighbors?",
+    "options": [
+      "LS Acknowledgment",
+      "Hello",
+      "LS Update only",
+      "Database Description only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Hello packets establish and maintain neighbor relationships.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-572",
+    "topic": "connectivity",
+    "question": "Which OSPF packet type summarizes database contents during adjacency formation?",
+    "options": [
+      "Database Description",
+      "Hello",
+      "Link State Update only",
+      "Link State Acknowledgment"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "DD packets exchange database summaries.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-573",
+    "topic": "connectivity",
+    "question": "Which OSPF database holds topology information?",
+    "options": [
+      "ARP cache",
+      "MAC table",
+      "NAT table",
+      "Link-state database"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "LSDB contains link-state information used by SPF.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-574",
+    "topic": "connectivity",
+    "question": "Which command displays the OSPF link-state database?",
+    "options": [
+      "show spanning-tree",
+      "show ip arp",
+      "show ip ospf database",
+      "show ip route static"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The database output shows LSAs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-575",
+    "topic": "connectivity",
+    "question": "Which command shows OSPF interface timers and cost?",
+    "options": [
+      "show ip protocols only",
+      "show ip ospf interface",
+      "show ip nat statistics",
+      "show cdp neighbors"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "OSPF interface output includes cost, network type and timers.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-576",
+    "topic": "connectivity",
+    "question": "Which OSPF command enables area 0 on a particular IPv4 IOS interface for process 1?",
+    "options": [
+      "ip ospf 1 area 0",
+      "router ospf 1 area 0",
+      "ospf network area 0",
+      "ip route ospf 1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The interface-level command activates OSPF directly.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-577",
+    "topic": "connectivity",
+    "question": "Which wildcard mask selects exactly one interface IP in an OSPF network statement?",
+    "options": [
+      "255.255.255.255",
+      "0.0.0.255",
+      "255.255.255.0",
+      "0.0.0.0"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A zero wildcard requires an exact match.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-578",
+    "topic": "connectivity",
+    "question": "What is the effect of the OSPF network statement on IOS?",
+    "options": [
+      "Sets the router ID directly",
+      "Advertises every external prefix automatically",
+      "Selects matching interfaces for OSPF and assigns their area",
+      "Creates a static route to the stated network"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The network statement matches local interface addresses.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-579",
+    "topic": "connectivity",
+    "question": "Which router ID is preferred by IOS OSPF if none is configured and loopbacks exist at process initialization?",
+    "options": [
+      "Area number",
+      "Highest IPv4 address on a loopback",
+      "Lowest physical interface address",
+      "Highest MAC address"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "IOS normally prefers the highest loopback IPv4 address.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-580",
+    "topic": "connectivity",
+    "question": "What is an OSPF router ID's format?",
+    "options": [
+      "32-bit value represented as dotted decimal",
+      "48-bit MAC address",
+      "128-bit IPv6 address only",
+      "16-bit VLAN ID"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "OSPF identifies routers with a 32-bit ID.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-581",
+    "topic": "connectivity",
+    "question": "What is the typical default OSPF hello interval for broadcast Ethernet on IOS?",
+    "options": [
+      "1 second",
+      "30 seconds",
+      "60 seconds",
+      "10 seconds"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Broadcast Ethernet commonly uses 10-second hellos.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-582",
+    "topic": "connectivity",
+    "question": "What is the typical default OSPF dead interval for broadcast Ethernet on IOS?",
+    "options": [
+      "120 seconds",
+      "5 seconds",
+      "40 seconds",
+      "10 seconds"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The default dead interval is four times the hello interval.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-583",
+    "topic": "connectivity",
+    "question": "What is the OSPF BDR's role?",
+    "options": [
+      "Assign IP addresses",
+      "Take over DR duties if the DR fails",
+      "Block all data traffic",
+      "Replace every DROTHER router"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The backup designated router is prepared to replace the DR.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-584",
+    "topic": "connectivity",
+    "question": "Which protocol provides a standards-based first-hop redundancy mechanism?",
+    "options": [
+      "VRRP",
+      "HSRP only",
+      "LACP",
+      "CDP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "VRRP is standardized.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-585",
+    "topic": "connectivity",
+    "question": "What does equal-cost multipath routing allow?",
+    "options": [
+      "Ignore the longest-prefix rule",
+      "Route every packet through every path",
+      "Remove need for route metrics",
+      "Install multiple suitable equal-cost next hops"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "ECMP allows load sharing over equal-cost paths.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-586",
+    "topic": "connectivity",
+    "question": "What happens to a directly connected route when the associated interface goes down?",
+    "options": [
+      "Its metric becomes zero forever",
+      "It converts to OSPF",
+      "It is normally removed from the routing table",
+      "It becomes permanent static route"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Connected routes depend on operational interface state.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-587",
+    "topic": "connectivity",
+    "question": "Which routing concept describes aggregating several contiguous networks into one prefix?",
+    "options": [
+      "VLAN pruning",
+      "Route summarization",
+      "Port mirroring",
+      "NAT overload"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Summarization reduces the number of advertised prefixes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-588",
+    "topic": "connectivity",
+    "question": "Which protocol does ping primarily use?",
+    "options": [
+      "ICMP",
+      "TCP",
+      "UDP",
+      "ARP only"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Ping uses ICMP echo messages.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-589",
+    "topic": "connectivity",
+    "question": "Which mechanism allows traceroute to discover intermediate routers?",
+    "options": [
+      "DNS reverse lookup alone",
+      "Ethernet broadcast flooding",
+      "LACP negotiation",
+      "Progressively increasing TTL or Hop Limit and ICMP expiry responses"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Each expiry can reveal a hop.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-590",
+    "topic": "connectivity",
+    "question": "A ping to a remote IP fails. Which conclusion is justified?",
+    "options": [
+      "The switch is definitely faulty",
+      "DNS must be broken",
+      "Connectivity or ICMP handling needs investigation",
+      "The destination is definitely powered off"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Ping failure alone does not isolate the cause.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-591",
+    "topic": "services",
+    "question": "What is the role of the DHCP giaddr field?",
+    "options": [
+      "Hold TCP destination port",
+      "Identify the relay network to the DHCP server",
+      "Store DNS hostname",
+      "Identify STP root"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The gateway address helps select the appropriate DHCP subnet.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-592",
+    "topic": "services",
+    "question": "Which IOS global command starts configuring a DHCP pool named USERS?",
+    "options": [
+      "ip dhcp pool USERS",
+      "dhcp relay USERS",
+      "ip helper-address USERS",
+      "ip dhcp excluded-address USERS"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The ip dhcp pool command enters pool configuration.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-593",
+    "topic": "services",
+    "question": "Which DHCP pool command specifies the clients' default gateway?",
+    "options": [
+      "ip route",
+      "router-id",
+      "gateway-of-last-resort",
+      "default-router"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The default-router option supplies gateway addresses.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-594",
+    "topic": "services",
+    "question": "Which DHCP pool command specifies DNS resolvers?",
+    "options": [
+      "domain-lookup",
+      "logging host",
+      "dns-server",
+      "ip name-server only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The dns-server DHCP option supplies resolver IPs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-595",
+    "topic": "services",
+    "question": "Which IOS command shows leased IPv4 addresses from its DHCP server?",
+    "options": [
+      "show vlan brief",
+      "show ip dhcp binding",
+      "show ip nat translations",
+      "show ip arp only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "DHCP bindings list allocated leases.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-596",
+    "topic": "services",
+    "question": "What happens at DHCP T1 under typical lease renewal?",
+    "options": [
+      "Client attempts renewal with its original server",
+      "Client immediately releases address",
+      "Client changes VLAN",
+      "Server sends ARP for every subnet"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "T1 normally starts unicast renewal.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-597",
+    "topic": "services",
+    "question": "Which DHCP message informs a server that an offered address appears already in use?",
+    "options": [
+      "Release",
+      "Inform",
+      "Offer",
+      "Decline"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "DHCPDECLINE reports a detected address conflict.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-598",
+    "topic": "services",
+    "question": "Which DHCP message requests configuration options without requesting a new lease?",
+    "options": [
+      "Decline",
+      "NAK",
+      "Inform",
+      "Discover"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "DHCPINFORM can obtain options for an already configured address.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-599",
+    "topic": "services",
+    "question": "Which DNS transport is used for ordinary small queries by default?",
+    "options": [
+      "TCP 443 only",
+      "UDP 53",
+      "TCP 22",
+      "UDP 67"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Classic DNS typically begins with UDP 53; TCP is also supported.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-600",
+    "topic": "services",
+    "question": "Which DNS record aliases one hostname to another?",
+    "options": [
+      "CNAME",
+      "A",
+      "MX",
+      "PTR"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CNAME points an alias to a canonical name.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-601",
+    "topic": "services",
+    "question": "Which DNS record identifies mail exchangers for a domain?",
+    "options": [
+      "AAAA",
+      "PTR",
+      "SOA only",
+      "MX"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "MX identifies mail servers and preferences.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-602",
+    "topic": "services",
+    "question": "What does DNS TTL indicate?",
+    "options": [
+      "TCP session duration",
+      "DHCP lease duration",
+      "How long a record may be cached",
+      "Maximum Ethernet frame size"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "DNS TTL controls cache lifetime.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-603",
+    "topic": "services",
+    "question": "What does a recursive DNS resolver do?",
+    "options": [
+      "Rewrites Ethernet headers only",
+      "Obtains an answer on behalf of the client",
+      "Assigns VLANs",
+      "Elects a routing master"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A recursive resolver follows DNS resolution as needed.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-604",
+    "topic": "services",
+    "question": "What is an inside local address in Cisco NAT terminology?",
+    "options": [
+      "Address of an inside host as represented on the inside network",
+      "Public translated address of inside host",
+      "Outside server public address",
+      "Outside server translated local address"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Inside local is the internal representation of an inside host.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-605",
+    "topic": "services",
+    "question": "What is an inside global address in Cisco NAT terminology?",
+    "options": [
+      "Private inside host address only",
+      "Outside host original address",
+      "Local loopback only",
+      "Address representing an inside host to the outside network"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Inside global represents the translated inside host.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-606",
+    "topic": "services",
+    "question": "What is dynamic NAT's main distinction from static NAT?",
+    "options": [
+      "All mappings are permanent",
+      "No translation occurs",
+      "Mappings are allocated from a pool on demand",
+      "Every inside host always shares a single port"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Dynamic NAT allocates addresses as needed.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-607",
+    "topic": "services",
+    "question": "Which IOS keyword enables PAT with an inside source NAT rule?",
+    "options": [
+      "trunk",
+      "overload",
+      "preempt",
+      "passive"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Overload enables sharing translated addresses with port identifiers.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-608",
+    "topic": "services",
+    "question": "What does show ip nat statistics report?",
+    "options": [
+      "NAT counters and configuration summary",
+      "STP priorities",
+      "Wireless clients only",
+      "OSPF topology"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "It provides translation counts and NAT statistics.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-609",
+    "topic": "services",
+    "question": "Why might PAT run out of available mappings?",
+    "options": [
+      "VLAN ID exhaustion directly",
+      "NTP stratum too low",
+      "STP root failure only",
+      "Finite address and transport-port resources"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "PAT has a finite translation tuple space.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-610",
+    "topic": "services",
+    "question": "Which protocol is used by traditional NTP?",
+    "options": [
+      "UDP 161",
+      "TCP 49",
+      "UDP 123",
+      "TCP 123"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "NTP uses UDP port 123.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-611",
+    "topic": "services",
+    "question": "What does NTP stratum represent?",
+    "options": [
+      "Number of NTP clients",
+      "Logical distance from a reference clock",
+      "Seconds of packet delay",
+      "VLAN priority"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Stratum indicates position in the clock hierarchy.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-612",
+    "topic": "services",
+    "question": "What is the NTP stratum of an unsynchronized system?",
+    "options": [
+      "16",
+      "0",
+      "1",
+      "8"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Stratum 16 indicates unsynchronized.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-613",
+    "topic": "services",
+    "question": "Which IOS command displays whether the system clock is synchronized by NTP?",
+    "options": [
+      "show clock detail only",
+      "show ip route",
+      "show logging",
+      "show ntp status"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "NTP status explicitly reports synchronization.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-614",
+    "topic": "services",
+    "question": "Which SNMP operation retrieves a managed object value?",
+    "options": [
+      "TRAP",
+      "INFORM only",
+      "GET",
+      "SET"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "GET requests an object's value.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-615",
+    "topic": "services",
+    "question": "Which SNMP operation modifies a writable managed object?",
+    "options": [
+      "TRAP",
+      "SET",
+      "GET",
+      "GETNEXT"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "SET requests a change to a managed variable.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-616",
+    "topic": "services",
+    "question": "What is a MIB in SNMP?",
+    "options": [
+      "Structured definition of managed objects",
+      "MAC address table",
+      "Routing protocol database",
+      "VLAN trunk list"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A MIB defines objects identified by OIDs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-617",
+    "topic": "services",
+    "question": "Which UDP port is conventionally used for SNMP agent requests?",
+    "options": [
+      "162",
+      "123",
+      "514",
+      "161"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "SNMP agents commonly receive requests on UDP 161.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-618",
+    "topic": "services",
+    "question": "Which UDP port commonly receives SNMP notifications at a manager?",
+    "options": [
+      "67",
+      "69",
+      "162",
+      "161"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "SNMP traps and informs commonly target UDP 162.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-619",
+    "topic": "services",
+    "question": "What is a limitation of SNMPv2c community strings?",
+    "options": [
+      "No UDP support",
+      "No built-in encryption of messages",
+      "No read operations",
+      "No device monitoring"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Community-based SNMP lacks cryptographic privacy.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-620",
+    "topic": "services",
+    "question": "Which syslog level represents debugging?",
+    "options": [
+      "7",
+      "0",
+      "3",
+      "5"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Debugging is severity 7.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-621",
+    "topic": "services",
+    "question": "Which syslog level represents informational messages?",
+    "options": [
+      "7",
+      "4",
+      "1",
+      "6"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Informational is severity 6.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-622",
+    "topic": "services",
+    "question": "Which syslog level represents errors?",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "0"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Error is severity 3.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-623",
+    "topic": "services",
+    "question": "A syslog threshold is warnings (4). Which severities are included?",
+    "options": [
+      "Only 7",
+      "0 through 4",
+      "4 through 7",
+      "Only 4"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Threshold logging includes more severe messages with lower numbers.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-624",
+    "topic": "services",
+    "question": "Which IOS command configures a remote syslog destination?",
+    "options": [
+      "logging host 192.0.2.10",
+      "ntp server 192.0.2.10",
+      "ip helper-address 192.0.2.10",
+      "snmp-server community 192.0.2.10"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "logging host sets a remote logging target.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-625",
+    "topic": "services",
+    "question": "Which traditional syslog transport uses UDP port 514?",
+    "options": [
+      "SNMP",
+      "NTP",
+      "SSH",
+      "Syslog"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Traditional syslog commonly uses UDP 514.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-626",
+    "topic": "services",
+    "question": "What is the purpose of QoS queuing?",
+    "options": [
+      "Select OSPF router IDs",
+      "Encrypt wireless traffic",
+      "Determine how competing packets wait for transmission",
+      "Allocate DNS names"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Queues schedule packets when output capacity is contested.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-627",
+    "topic": "services",
+    "question": "Which QoS behavior is important for delay-sensitive voice traffic?",
+    "options": [
+      "Always best effort without classification",
+      "Low-latency priority queuing with appropriate limits",
+      "Indefinite buffering",
+      "Random packet loss"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Priority scheduling can reduce voice delay and jitter.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-628",
+    "topic": "services",
+    "question": "What is jitter?",
+    "options": [
+      "Variation in packet delay",
+      "Absolute link speed",
+      "Packet payload size",
+      "Number of VLANs"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Jitter describes variation in arrival delay.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-629",
+    "topic": "services",
+    "question": "Which metric measures the time a packet takes to reach its destination?",
+    "options": [
+      "Throughput",
+      "RSSI",
+      "MTU",
+      "Latency"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Latency is elapsed transit time.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-630",
+    "topic": "services",
+    "question": "What is packet loss?",
+    "options": [
+      "Increased DNS TTL",
+      "A change in port speed",
+      "Packets failing to reach the intended destination",
+      "Duplicate MAC learning"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Loss means packets are dropped or otherwise not delivered.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-631",
+    "topic": "services",
+    "question": "Which QoS activity changes the DSCP field?",
+    "options": [
+      "Route summarization",
+      "Marking",
+      "Classification alone",
+      "Queuing alone"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Marking writes a traffic-class value.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-632",
+    "topic": "services",
+    "question": "What does congestion avoidance attempt to do?",
+    "options": [
+      "Manage queues before or during congestion to reduce severe overflow",
+      "Increase physical link speed automatically",
+      "Disable all packet scheduling",
+      "Replace routing"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mechanisms such as WRED can drop packets before queues fill.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-633",
+    "topic": "services",
+    "question": "Which TCP port is used by traditional Telnet?",
+    "options": [
+      "22",
+      "21",
+      "25",
+      "23"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Telnet uses TCP 23 and is normally unencrypted.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-634",
+    "topic": "services",
+    "question": "Which TCP port is used for the FTP control connection?",
+    "options": [
+      "22",
+      "69",
+      "21",
+      "20"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "FTP control uses TCP 21.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-635",
+    "topic": "services",
+    "question": "Which UDP port does an initial TFTP request target?",
+    "options": [
+      "123",
+      "69",
+      "67",
+      "53"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "TFTP initially contacts UDP port 69; subsequent transfer uses negotiated ports.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-636",
+    "topic": "services",
+    "question": "Which IOS command can copy running configuration to a TFTP server?",
+    "options": [
+      "copy running-config tftp:",
+      "copy tftp: running-config",
+      "show running-config tftp",
+      "ip tftp server running-config"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The source is running-config and destination is tftp.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-637",
+    "topic": "services",
+    "question": "Which IOS command saves running configuration to startup configuration?",
+    "options": [
+      "copy startup-config running-config",
+      "erase startup-config",
+      "reload",
+      "copy running-config startup-config"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Saving preserves configuration across reboot.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-638",
+    "topic": "services",
+    "question": "What is the purpose of an SSH host key?",
+    "options": [
+      "Determine VLAN priority",
+      "Choose OSPF path",
+      "Authenticate the server's identity to clients",
+      "Assign a DHCP lease"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Host keys help clients verify the SSH server.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-639",
+    "topic": "services",
+    "question": "Which IOS command sets the SSH protocol to version 2?",
+    "options": [
+      "ip domain-name ssh2",
+      "ip ssh version 2",
+      "transport input 2",
+      "ssh server vty 2"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The global command selects SSHv2.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-640",
+    "topic": "services",
+    "question": "Which feature commonly allows a network device to resolve hostnames for its own CLI commands?",
+    "options": [
+      "ip name-server",
+      "ip dhcp pool only",
+      "switchport mode access",
+      "ip nat inside"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ip name-server configures DNS resolvers for the device.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-641",
+    "topic": "services",
+    "question": "What is the purpose of a DHCP lease time?",
+    "options": [
+      "Control TCP retransmissions",
+      "Set DNS record priority",
+      "Control STP convergence",
+      "Specify how long an address allocation remains valid"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A lease is valid for a specified period.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-642",
+    "topic": "security",
+    "question": "Which IOS global command starts a named extended IPv4 ACL called WEB?",
+    "options": [
+      "ip access-group WEB extended",
+      "ip acl WEB in",
+      "ip access-list extended WEB",
+      "access-list extended WEB"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Named extended ACL configuration uses ip access-list extended.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-643",
+    "topic": "security",
+    "question": "Which IOS ACL command permits HTTPS from any source to host 192.0.2.8?",
+    "options": [
+      "permit ip any host 192.0.2.8 eq 443",
+      "permit tcp any host 192.0.2.8 eq 443",
+      "permit udp any host 192.0.2.8 eq 443",
+      "permit tcp host 192.0.2.8 any eq 443"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "TCP destination port 443 matches HTTPS to the given host.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-644",
+    "topic": "security",
+    "question": "In an extended ACL, what does eq 22 after the destination address mean?",
+    "options": [
+      "Match destination port 22",
+      "Match source port 22",
+      "Match VLAN 22",
+      "Match IP protocol number 22"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Port operator position determines source or destination matching.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-645",
+    "topic": "security",
+    "question": "What is the purpose of an ACL sequence number?",
+    "options": [
+      "Specify TCP sequence number",
+      "Set NAT timeout",
+      "Define interface MTU",
+      "Control entry ordering and allow editing"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Sequence numbers define ACE ordering.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-646",
+    "topic": "security",
+    "question": "Which IOS command applies an access-class to inbound VTY sessions?",
+    "options": [
+      "switchport access-class 10",
+      "ip route 10 in",
+      "access-class 10 in",
+      "ip access-group 10 in"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "VTY lines use access-class for access restrictions.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-647",
+    "topic": "security",
+    "question": "What does inbound ACL direction mean on a router interface?",
+    "options": [
+      "Traffic across all interfaces regardless of direction",
+      "Traffic entering that interface from the attached network",
+      "Traffic leaving toward the attached network",
+      "Traffic only from router itself"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Inbound refers to packets arriving at the interface.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-648",
+    "topic": "security",
+    "question": "What does outbound ACL direction mean on a router interface?",
+    "options": [
+      "Traffic exiting that interface toward its attached network",
+      "Traffic entering that interface",
+      "Traffic before every route lookup",
+      "Console login traffic only"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Outbound refers to packets leaving the interface.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-649",
+    "topic": "security",
+    "question": "Which wildcard bit means ignore the corresponding address bit?",
+    "options": [
+      "0",
+      "Either depending on VLAN",
+      "Only 255 in every octet",
+      "1"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Wildcard ones are don't-care bits.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-650",
+    "topic": "security",
+    "question": "What is a stateless ACL's limitation compared with a stateful firewall?",
+    "options": [
+      "It always encrypts payloads",
+      "It requires no rules",
+      "It does not inherently track connection state",
+      "It cannot match IP addresses"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Stateless filtering evaluates packet fields without a session table.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-651",
+    "topic": "security",
+    "question": "What does the established keyword match in a traditional Cisco TCP ACL?",
+    "options": [
+      "Verified TLS sessions",
+      "TCP packets with ACK or RST set",
+      "All UDP replies",
+      "Only SYN without ACK"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The keyword checks flags, not full connection state.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-652",
+    "topic": "security",
+    "question": "Which ACL entry matches ICMP echo requests to any destination from any source?",
+    "options": [
+      "permit icmp any any echo",
+      "permit tcp any any echo",
+      "permit icmp any any echo-reply",
+      "permit ip any any eq echo"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ICMP echo identifies the request message type.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-653",
+    "topic": "security",
+    "question": "Which attack involves forging ARP mappings to redirect local traffic?",
+    "options": [
+      "DNS recursion",
+      "OSPF summarization",
+      "DHCP renewal",
+      "ARP spoofing"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Forged ARP messages can poison neighbor caches.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-654",
+    "topic": "security",
+    "question": "Which attack attempts to exhaust a switch's dynamic MAC table?",
+    "options": [
+      "NTP synchronization",
+      "VLAN pruning",
+      "MAC flooding",
+      "ARP aging"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "MAC flooding introduces many source addresses.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-655",
+    "topic": "security",
+    "question": "Which attack attempts to consume available DHCP leases?",
+    "options": [
+      "TCP termination",
+      "DHCP starvation",
+      "OSPF adjacency formation",
+      "DNS zone transfer"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Starvation consumes the address pool through requests.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-656",
+    "topic": "security",
+    "question": "Which attack uses a fraudulent DHCP server to supply bad network settings?",
+    "options": [
+      "Rogue DHCP",
+      "MAC aging",
+      "Link aggregation",
+      "Route summarization"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Rogue servers may advertise malicious gateway or DNS settings.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-657",
+    "topic": "security",
+    "question": "What is the role of a DHCP snooping rate limit?",
+    "options": [
+      "Set interface physical speed",
+      "Limit all DNS responses",
+      "Set OSPF hello timers",
+      "Limit DHCP packet rates on selected interfaces"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Rate limits can mitigate DHCP abuse.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-658",
+    "topic": "security",
+    "question": "Which command enables DHCP snooping globally on IOS?",
+    "options": [
+      "ip arp inspection trust",
+      "switchport port-security",
+      "ip dhcp snooping",
+      "ip dhcp relay"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Global snooping must be enabled along with relevant VLANs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-659",
+    "topic": "security",
+    "question": "Which command enables DHCP snooping for VLAN 20 on IOS?",
+    "options": [
+      "switchport dhcp snooping vlan 20",
+      "ip dhcp snooping vlan 20",
+      "ip dhcp snooping trust vlan 20",
+      "ip helper-address vlan 20"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The VLAN command selects protected VLANs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-660",
+    "topic": "security",
+    "question": "Which command displays learned DHCP snooping bindings?",
+    "options": [
+      "show ip dhcp snooping binding",
+      "show ip dhcp pool",
+      "show ip nat translations",
+      "show ip ospf neighbor"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bindings include MAC, IP, VLAN and interface information.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-661",
+    "topic": "security",
+    "question": "Which IOS command enables Dynamic ARP Inspection for VLAN 20?",
+    "options": [
+      "ip arp inspection trust vlan 20",
+      "arp inspection global 20",
+      "ip dhcp snooping vlan 20",
+      "ip arp inspection vlan 20"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "DAI is enabled per VLAN.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-662",
+    "topic": "security",
+    "question": "Which interface command marks a DAI-trusted interface?",
+    "options": [
+      "switchport port-security trust",
+      "arp access-list trust",
+      "ip arp inspection trust",
+      "ip dhcp snooping trust only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "DAI has its own trust setting.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-663",
+    "topic": "security",
+    "question": "What may be needed for DAI to validate static-address hosts without DHCP bindings?",
+    "options": [
+      "Enable PAT",
+      "ARP ACL or appropriate static binding support",
+      "Disable IP routing",
+      "Change OSPF area"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "DAI needs a trusted validation source for non-DHCP hosts.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-664",
+    "topic": "security",
+    "question": "What is IP Source Guard intended to prevent?",
+    "options": [
+      "Source IP spoofing on Layer 2 access ports",
+      "OSPF area mismatch",
+      "DNS caching",
+      "EtherChannel hashing"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IP Source Guard filters traffic based on permitted source bindings.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-665",
+    "topic": "security",
+    "question": "Which command enables ordinary switchport port security?",
+    "options": [
+      "ip port-security",
+      "port-security global enable",
+      "switchport security mode trunk",
+      "switchport port-security"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Port security is enabled in interface configuration.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-666",
+    "topic": "security",
+    "question": "Which command limits a port to two secure MAC addresses?",
+    "options": [
+      "mac address-table aging-time 2",
+      "switchport access vlan 2",
+      "switchport port-security maximum 2",
+      "switchport port-security violation 2"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Maximum sets the allowed secure MAC count.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-667",
+    "topic": "security",
+    "question": "Which command configures sticky secure MAC learning?",
+    "options": [
+      "switchport mode sticky",
+      "switchport port-security mac-address sticky",
+      "switchport port-security maximum sticky",
+      "mac address-table static sticky"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Sticky learning adds secure addresses to running configuration.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-668",
+    "topic": "security",
+    "question": "What is the usual default maximum number of secure MAC addresses on a Cisco port with port security enabled?",
+    "options": [
+      "1",
+      "2",
+      "10",
+      "128"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The usual IOS default maximum is one secure MAC.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-669",
+    "topic": "security",
+    "question": "Which command displays port-security violations and status for Gi1/0/1?",
+    "options": [
+      "show ip interface brief gi1/0/1",
+      "show spanning-tree root",
+      "show ip dhcp binding",
+      "show port-security interface gi1/0/1"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Port-security interface output reports violation details.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-670",
+    "topic": "security",
+    "question": "What does an 802.1X supplicant represent?",
+    "options": [
+      "Switch port authenticator",
+      "DHCP relay",
+      "Endpoint requesting authenticated access",
+      "RADIUS authentication server"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The supplicant is the client-side authentication entity.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-671",
+    "topic": "security",
+    "question": "What does an 802.1X authenticator commonly represent?",
+    "options": [
+      "NTP master",
+      "Switch or AP enforcing access",
+      "Endpoint password manager",
+      "DNS resolver"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The authenticator controls network access and exchanges authentication messages.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-672",
+    "topic": "security",
+    "question": "Which UDP port commonly carries RADIUS authentication requests?",
+    "options": [
+      "1812",
+      "1813",
+      "49",
+      "514"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "RADIUS authentication commonly uses UDP 1812.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-673",
+    "topic": "security",
+    "question": "Which UDP port commonly carries RADIUS accounting requests?",
+    "options": [
+      "1812",
+      "49",
+      "123",
+      "1813"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "RADIUS accounting commonly uses UDP 1813.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-674",
+    "topic": "security",
+    "question": "Which AAA method uses an external centralized service for device access control?",
+    "options": [
+      "ARP",
+      "STP",
+      "TACACS+",
+      "Local console only"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TACACS+ provides centralized AAA.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-675",
+    "topic": "security",
+    "question": "What does authentication establish?",
+    "options": [
+      "Network topology",
+      "Claimed identity",
+      "Allowed commands only",
+      "Log retention policy"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Authentication verifies identity.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-676",
+    "topic": "security",
+    "question": "What is an example of something you are in MFA?",
+    "options": [
+      "Fingerprint",
+      "Password",
+      "Smart card",
+      "Security token"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Biometrics are inherence factors.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-677",
+    "topic": "security",
+    "question": "What is an example of a possession factor?",
+    "options": [
+      "Password",
+      "PIN",
+      "Security question",
+      "Hardware token"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A physical token is something the user possesses.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-678",
+    "topic": "security",
+    "question": "What is a brute-force password attack?",
+    "options": [
+      "A DNS zone transfer",
+      "An OSPF election",
+      "Repeated attempts to guess credentials",
+      "A normal password reset"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Brute force tests candidate credentials.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-679",
+    "topic": "security",
+    "question": "What is a denial-of-service attack intended to affect?",
+    "options": [
+      "VLAN numbering",
+      "Availability",
+      "Only confidentiality",
+      "Only nonrepudiation"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "DoS attempts to disrupt legitimate access to services.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-680",
+    "topic": "security",
+    "question": "Which CIA triad property protects information from unauthorized disclosure?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Accounting"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Confidentiality limits disclosure.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-681",
+    "topic": "security",
+    "question": "Which CIA triad property protects information against unauthorized modification?",
+    "options": [
+      "Confidentiality",
+      "Availability",
+      "Authentication only",
+      "Integrity"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Integrity preserves correctness and prevents unauthorized changes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-682",
+    "topic": "security",
+    "question": "Which CIA triad property ensures services remain accessible when needed?",
+    "options": [
+      "Integrity",
+      "Authorization",
+      "Availability",
+      "Confidentiality"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Availability concerns timely legitimate access.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-683",
+    "topic": "security",
+    "question": "What is social engineering?",
+    "options": [
+      "Encrypting packets",
+      "Manipulating people to bypass security",
+      "Changing route metrics",
+      "Negotiating LACP"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Social engineering targets human trust and behavior.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-684",
+    "topic": "security",
+    "question": "What is a security policy's main purpose?",
+    "options": [
+      "Define required rules and expectations for protecting assets",
+      "Guarantee no vulnerabilities",
+      "Replace authentication",
+      "Automatically configure every device"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Policies establish organizational requirements.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-685",
+    "topic": "security",
+    "question": "What is the benefit of network segmentation?",
+    "options": [
+      "Eliminate all malware",
+      "Make every host publicly accessible",
+      "Remove need for routing",
+      "Limit unnecessary connectivity and contain compromise"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Segmentation constrains lateral access and broadcast domains.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-686",
+    "topic": "security",
+    "question": "Which security control provides an additional barrier if a password is stolen?",
+    "options": [
+      "LACP active mode",
+      "DNS cache",
+      "MFA",
+      "Longer DHCP lease"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "MFA requires another independent factor.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-687",
+    "topic": "security",
+    "question": "What is a purpose of security awareness training?",
+    "options": [
+      "Configure trunk interfaces",
+      "Help users recognize and report suspicious activity",
+      "Replace technical controls entirely",
+      "Remove all passwords"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Training reduces human susceptibility to threats.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-688",
+    "topic": "security",
+    "question": "What does a VPN tunnel encapsulate?",
+    "options": [
+      "Traffic between VPN endpoints",
+      "Only DHCP offers",
+      "Only switch BPDUs",
+      "Only DNS PTR records"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "VPN tunnels carry protected traffic over another network.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-689",
+    "topic": "security",
+    "question": "Which IPsec protocol commonly provides payload confidentiality?",
+    "options": [
+      "AH",
+      "ARP",
+      "GRE alone",
+      "ESP"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "ESP can encrypt IP payloads.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-690",
+    "topic": "security",
+    "question": "Which IPsec component negotiates security associations and keys?",
+    "options": [
+      "CDP",
+      "DHCP",
+      "IKE",
+      "LACP"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "IKE establishes keying material and security associations.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-691",
+    "topic": "security",
+    "question": "What is the difference between a remote-access and site-to-site VPN?",
+    "options": [
+      "Both are VLAN protocols",
+      "Remote access connects individual clients; site-to-site connects networks",
+      "Remote access never encrypts",
+      "Site-to-site connects only single users"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The endpoint roles differ.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-692",
+    "topic": "security",
+    "question": "Which older wireless encryption protocol is considered insecure and obsolete?",
+    "options": [
+      "WEP",
+      "WPA3-Personal",
+      "WPA2 with AES-CCMP",
+      "WPA3-Enterprise"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "WEP has fundamental cryptographic weaknesses.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-693",
+    "topic": "security",
+    "question": "Which encryption mechanism is associated with WPA2 using AES?",
+    "options": [
+      "TKIP only",
+      "WEP RC4",
+      "PAP",
+      "CCMP"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "CCMP uses AES for protected wireless frames.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-694",
+    "topic": "security",
+    "question": "What does a wireless captive portal commonly provide?",
+    "options": [
+      "OSPF routing election",
+      "EtherChannel negotiation",
+      "Web-based access or acceptance workflow",
+      "Guaranteed radio encryption"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Captive portals control initial access but do not themselves guarantee link encryption.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-695",
+    "topic": "security",
+    "question": "What is the purpose of a local username secret on IOS?",
+    "options": [
+      "Configure SNMP trap destination",
+      "Configure a local account with a hashed password",
+      "Set an interface IP address",
+      "Define OSPF neighbor"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "username secret stores a hashed credential.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-696",
+    "topic": "security",
+    "question": "Which VTY command uses the local username database for login?",
+    "options": [
+      "login local",
+      "login authentication none",
+      "transport output ssh",
+      "enable secret"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "login local uses configured local users.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-697",
+    "topic": "security",
+    "question": "What is the limitation of IOS service password-encryption's traditional type 7 encoding?",
+    "options": [
+      "It disables all passwords",
+      "It provides AES-256 TLS",
+      "It creates an SSH key",
+      "It is reversible obfuscation, not strong hashing"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Type 7 is easily reversible and not strong protection.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-698",
+    "topic": "automation",
+    "question": "Which REST characteristic means each request contains information needed to process it?",
+    "options": [
+      "Route redistribution",
+      "Port security",
+      "Statelessness",
+      "Layer 2 switching"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Stateless requests do not rely on server-side client session context.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-699",
+    "topic": "automation",
+    "question": "What does a REST URI usually identify?",
+    "options": [
+      "A radio frequency",
+      "A resource",
+      "A physical MAC table",
+      "An OSPF router ID only"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "URIs identify API resources.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-700",
+    "topic": "automation",
+    "question": "Which HTTP method is safe and normally idempotent?",
+    "options": [
+      "GET",
+      "POST",
+      "PATCH always",
+      "CONNECT"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "GET retrieves resources without intended state change.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-701",
+    "topic": "automation",
+    "question": "Which HTTP method is defined as idempotent but not safe?",
+    "options": [
+      "POST",
+      "CONNECT",
+      "PATCH always",
+      "DELETE"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Repeating DELETE has the same intended resource-removal effect.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-702",
+    "topic": "automation",
+    "question": "Which HTTP status indicates malformed or otherwise invalid client request?",
+    "options": [
+      "503",
+      "302",
+      "400",
+      "200"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "400 is Bad Request.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-703",
+    "topic": "automation",
+    "question": "Which HTTP status indicates internal server error?",
+    "options": [
+      "401",
+      "500",
+      "404",
+      "201"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "500 denotes a server-side failure.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-704",
+    "topic": "automation",
+    "question": "Which HTTP status indicates service temporarily unavailable?",
+    "options": [
+      "503",
+      "201",
+      "204",
+      "401"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "503 represents temporary unavailability.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-705",
+    "topic": "automation",
+    "question": "Which HTTP status indicates a rate limit has been exceeded?",
+    "options": [
+      "204",
+      "301",
+      "404",
+      "429"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "429 means Too Many Requests.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-706",
+    "topic": "automation",
+    "question": "Which HTTP status indicates a resource conflict?",
+    "options": [
+      "201",
+      "202",
+      "409",
+      "200"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "409 indicates a conflict with current resource state.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-707",
+    "topic": "automation",
+    "question": "Which HTTP status indicates a successful ordinary request?",
+    "options": [
+      "403",
+      "200",
+      "400",
+      "500"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "200 OK denotes success.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-708",
+    "topic": "automation",
+    "question": "Which HTTP header commonly carries a bearer access token?",
+    "options": [
+      "Authorization",
+      "Content-Length",
+      "Date",
+      "Host"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bearer tokens are commonly placed in the Authorization header.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-709",
+    "topic": "automation",
+    "question": "What is a key reason to avoid hardcoding API credentials in scripts?",
+    "options": [
+      "Improve Ethernet speed",
+      "Reduce OSPF metric",
+      "Change VLAN identifiers",
+      "Prevent accidental exposure in source control"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Secrets in code can be leaked and reused.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-710",
+    "topic": "automation",
+    "question": "What should an API client generally do when receiving HTTP 429 with Retry-After?",
+    "options": [
+      "Delete the resource",
+      "Ignore authentication forever",
+      "Respect the indicated delay before retrying",
+      "Retry continuously without delay"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Retry-After can tell clients when to retry.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-711",
+    "topic": "automation",
+    "question": "What is API pagination?",
+    "options": [
+      "Increase Ethernet MTU",
+      "Retrieve a large result set in separate pages",
+      "Encrypt every response",
+      "Convert IP address to MAC"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Pagination limits response size and requires retrieving additional pages.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-712",
+    "topic": "automation",
+    "question": "Why use HTTPS instead of HTTP for network management APIs?",
+    "options": [
+      "Protect credentials and data in transit",
+      "Automatically grant admin privileges",
+      "Eliminate need for API authentication",
+      "Guarantee correct configuration"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TLS protects transport confidentiality and integrity.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-713",
+    "topic": "automation",
+    "question": "What is a JSON object?",
+    "options": [
+      "Ordered array only",
+      "Ethernet frame",
+      "Binary routing table",
+      "Collection of name-value pairs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "JSON objects use curly braces and string keys.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-714",
+    "topic": "automation",
+    "question": "Which literal represents JSON null?",
+    "options": [
+      "NULL",
+      "undefined",
+      "null",
+      "None"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "JSON null is lowercase null.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-715",
+    "topic": "automation",
+    "question": "Which JSON value is a string?",
+    "options": [
+      "null",
+      "\"20\"",
+      "20",
+      "true"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Double quotes denote a string.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-716",
+    "topic": "automation",
+    "question": "Which JSON syntax represents an empty object?",
+    "options": [
+      "{}",
+      "[]",
+      "()",
+      "<>"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Curly braces enclose object members.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-717",
+    "topic": "automation",
+    "question": "Which JSON syntax represents an empty array?",
+    "options": [
+      "{}",
+      "()",
+      "\"\"",
+      "[]"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Square brackets enclose array elements.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-718",
+    "topic": "automation",
+    "question": "Which JSON construct can hold values of different types?",
+    "options": [
+      "Only booleans",
+      "Only null",
+      "Array",
+      "Only numbers"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "JSON arrays may contain mixed JSON value types.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-719",
+    "topic": "automation",
+    "question": "What is invalid in strict JSON?",
+    "options": [
+      "A boolean value",
+      "A trailing comma after the final member",
+      "A nested object",
+      "An array of strings"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "JSON disallows trailing commas.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-720",
+    "topic": "automation",
+    "question": "Which tool is commonly agentless and uses SSH or APIs to manage devices?",
+    "options": [
+      "Ansible",
+      "STP",
+      "Wireshark",
+      "TFTP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Ansible can manage systems without installing a dedicated agent.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-721",
+    "topic": "automation",
+    "question": "What is an Ansible inventory used for?",
+    "options": [
+      "Store OSPF LSAs",
+      "Assign Ethernet frame tags",
+      "Replace SSH authentication",
+      "Define managed hosts and groups"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Inventory identifies targets and associated variables.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-722",
+    "topic": "automation",
+    "question": "What is an Ansible playbook used for?",
+    "options": [
+      "Allocate public DNS zones automatically",
+      "Act as physical patch panel",
+      "Describe automation tasks for managed hosts",
+      "Capture Ethernet frames"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Playbooks declare plays and tasks.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-723",
+    "topic": "automation",
+    "question": "What is a Terraform provider?",
+    "options": [
+      "A JSON array",
+      "Plugin interacting with a target platform API",
+      "A physical router",
+      "An Ethernet frame"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Providers implement resource and data-source operations.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-724",
+    "topic": "automation",
+    "question": "What does terraform plan primarily do?",
+    "options": [
+      "Preview proposed infrastructure changes",
+      "Apply changes automatically by default",
+      "Delete all state",
+      "Configure a switch console directly"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Plan shows proposed changes before application.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-725",
+    "topic": "automation",
+    "question": "What does terraform apply primarily do?",
+    "options": [
+      "Only format files",
+      "Only list provider versions",
+      "Always destroy resources",
+      "Execute approved planned infrastructure changes"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Apply performs infrastructure operations.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-726",
+    "topic": "automation",
+    "question": "What is the role of Terraform state?",
+    "options": [
+      "Replace network device running configuration",
+      "Act as DHCP server",
+      "Track managed infrastructure and resource relationships",
+      "Store all Ethernet frames"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "State associates configured resources with real objects.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-727",
+    "topic": "automation",
+    "question": "What is a benefit of testing automation in a lab first?",
+    "options": [
+      "Remove need for monitoring",
+      "Identify errors before production deployment",
+      "Guarantee production has no risk",
+      "Eliminate change approvals"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Preproduction testing reduces operational risk.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-728",
+    "topic": "automation",
+    "question": "What is a configuration drift example?",
+    "options": [
+      "Device settings changed outside the intended automation workflow",
+      "A normal unchanged plan",
+      "A successful DNS lookup",
+      "A stable routing adjacency"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Drift is divergence from intended configuration.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-729",
+    "topic": "automation",
+    "question": "What is a rollback plan's purpose?",
+    "options": [
+      "Ignore failed changes",
+      "Always delete the network",
+      "Avoid maintaining backups",
+      "Restore a known-good state if a change causes problems"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Rollback reduces recovery risk.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-730",
+    "topic": "automation",
+    "question": "What is a template in network automation?",
+    "options": [
+      "An OSPF area",
+      "A DHCP lease",
+      "Reusable configuration structure with variable inputs",
+      "Physical network cable"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Templates produce consistent configurations from inputs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-731",
+    "topic": "automation",
+    "question": "Which practice makes automated configuration changes easier to audit?",
+    "options": [
+      "Disabling monitoring",
+      "Version control and change logs",
+      "Hardcoding secrets",
+      "Deleting previous configurations"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Change history supports review and accountability.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-732",
+    "topic": "automation",
+    "question": "What is the management plane responsible for?",
+    "options": [
+      "Device administration, monitoring and configuration",
+      "Ordinary transit packet forwarding only",
+      "Physical cabling",
+      "Wireless modulation"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The management plane supports operational access.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-733",
+    "topic": "automation",
+    "question": "What is a forwarding information base (FIB) primarily used for?",
+    "options": [
+      "Store passwords",
+      "Manage DNS records",
+      "Collect syslog messages",
+      "Efficient packet forwarding decisions"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The FIB contains forwarding information derived from routing and other inputs.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-734",
+    "topic": "automation",
+    "question": "What is a routing information base (RIB) primarily used for?",
+    "options": [
+      "Track DHCP leases only",
+      "Configure Ethernet duplex",
+      "Hold routing information selected or considered by control plane",
+      "Store wireless encryption keys"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The RIB contains route information.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-735",
+    "topic": "automation",
+    "question": "In controller-based networks, must all user packets pass through the controller?",
+    "options": [
+      "Only if DHCP is used",
+      "No, forwarding can remain distributed",
+      "Yes, always",
+      "Only if IPv6"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Controllers coordinate policy and control without necessarily carrying data traffic.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-736",
+    "topic": "automation",
+    "question": "Which architecture separates logical control functions from forwarding functions?",
+    "options": [
+      "Software-defined networking",
+      "Unmanaged hub networking",
+      "Traditional patch panel",
+      "Point-to-point copper only"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SDN separates or abstracts control from the forwarding plane.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-737",
+    "topic": "automation",
+    "question": "What is a network fabric?",
+    "options": [
+      "A single DNS record",
+      "Only a console cable",
+      "A password policy",
+      "Interconnected network infrastructure providing connectivity and policy"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A fabric provides structured connectivity across network nodes.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-738",
+    "topic": "automation",
+    "question": "What is an endpoint identifier used for in many overlay designs?",
+    "options": [
+      "Define DNS TTL",
+      "Set interface duplex",
+      "Identify a logical endpoint independently of transport location",
+      "Represent an Ethernet cable length"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Overlays can separate endpoint identity from physical location.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-739",
+    "topic": "automation",
+    "question": "What is a network intent model?",
+    "options": [
+      "A physical cabling diagram only",
+      "Express desired outcomes rather than only individual device commands",
+      "A fixed MAC address table",
+      "A random sequence of CLI commands"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Intent describes desired network behavior or policy.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-740",
+    "topic": "automation",
+    "question": "What is telemetry used for?",
+    "options": [
+      "Collect operational measurements and state",
+      "Allocate VLAN IDs by itself",
+      "Encrypt all traffic",
+      "Replace routing protocols"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Telemetry provides visibility into performance and health.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-741",
+    "topic": "automation",
+    "question": "Which AI application can identify unusual patterns in interface metrics?",
+    "options": [
+      "DHCP relay",
+      "STP election",
+      "Static NAT",
+      "Anomaly detection"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Anomaly detection flags deviations from learned normal behavior.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-742",
+    "topic": "automation",
+    "question": "What is a potential limitation of predictive models?",
+    "options": [
+      "They cannot use historical data",
+      "They always configure routers directly",
+      "Predictions can be inaccurate when conditions change",
+      "Predictions are guaranteed correct"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Models depend on data quality and changing conditions.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-743",
+    "topic": "automation",
+    "question": "What is a useful human review step for AI-generated ACLs?",
+    "options": [
+      "Ignore test results",
+      "Validate matching logic, order and intended traffic flows",
+      "Deploy without checking",
+      "Remove implicit deny assumptions"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Generated rules require technical verification.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-744",
+    "topic": "automation",
+    "question": "What is an example of machine learning classification in network operations?",
+    "options": [
+      "Label observed traffic patterns into categories",
+      "Manually set a VLAN number",
+      "Create a cable label",
+      "Run a static route command"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Classification assigns observations to learned categories.",
+    "difficulty": "medium",
+    "type": "single"
+  },
+  {
+    "id": "ccna-745",
+    "topic": "automation",
+    "question": "Why should sensitive network configurations not be sent to unapproved AI services?",
+    "options": [
+      "They always disable switches",
+      "They prevent DHCP operation",
+      "They change Ethernet frame sizes",
+      "They may expose confidential addresses, credentials or topology"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Data handling and organizational policy matter.",
+    "difficulty": "medium",
+    "type": "single"
   }
 ];
